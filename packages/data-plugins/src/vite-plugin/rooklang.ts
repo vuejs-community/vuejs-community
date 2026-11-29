@@ -25,7 +25,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/QWERN-9876r/RookLang',
     npm: 'https://www.npmjs.com/package/rooklang',
-    website: 'https://qwern-9876r.github.io/RookLang/',
+    website: 'https://rooklang.tech/',
   },
   source: {
     github: 'QWERN-9876r/RookLang',

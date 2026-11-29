@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@jk2908/cxx',
-  description: 'Utilities for generating styles in React 19',
+  description: 'Build-time CSS template tag utilities for React and Solid',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -14,6 +14,8 @@ export default defineProjectMeta({
     'lightningcss',
     'react',
     'react19',
+    'solid',
+    'solidjs',
     'vite',
     'vite-plugin',
   ],

@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/B-Commissions/Gantry',
+    github: 'https://github.com/BlueBeard63/Gantry',
     npm: 'https://www.npmjs.com/package/gantry-web',
-    website: 'https://github.com/B-Commissions/Gantry',
+    website: 'https://github.com/BlueBeard63/Gantry',
   },
   source: {
-    github: 'B-Commissions/Gantry',
+    github: 'BlueBeard63/Gantry',
     npm: 'gantry-web',
   },
   stats: {
