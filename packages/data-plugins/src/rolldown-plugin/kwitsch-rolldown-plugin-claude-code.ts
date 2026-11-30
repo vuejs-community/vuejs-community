@@ -15,11 +15,11 @@ export default defineProjectMeta({
     'rolldown-plugin',
   ],
   links: {
-    github: 'https://github.com/kwitsch/rolldown-plugin-claude-code',
+    github: 'https://github.com/kwitsch/claude-code-plugin-tooling',
     npm: 'https://www.npmjs.com/package/@kwitsch/rolldown-plugin-claude-code',
   },
   source: {
-    github: 'kwitsch/rolldown-plugin-claude-code',
+    github: 'kwitsch/claude-code-plugin-tooling',
     npm: '@kwitsch/rolldown-plugin-claude-code',
   },
 })

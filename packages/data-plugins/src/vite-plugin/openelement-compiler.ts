@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@openelement/compiler',
-  description: 'Build-time compiler for OpenElement: transforms TSX with @element decorators into Part Program modules.',
+  description: 'Build-time compiler for OpenElement function components. Generates custom elements and server rendering code from JSX and TSX.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

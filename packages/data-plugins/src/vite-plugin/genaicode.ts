@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'genaicode',
-  description: 'Run your coding agents together: Claude Code, Codex, Antigravity and six more, on the logins you already have. A desktop app, a CLI with terminal and browser chat, and a TypeScript API.',
+  description: 'Work with your coding agents in one place: Claude Code, Codex, Antigravity and six more, on the logins you already have. A desktop app, a CLI with terminal and browser chat, and a TypeScript API.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

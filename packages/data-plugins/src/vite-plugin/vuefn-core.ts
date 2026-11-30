@@ -17,7 +17,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/pyyupsk/vuefn',
     npm: 'https://www.npmjs.com/package/@vuefn/core',
-    website: 'https://github.com/pyyupsk/vuefn#readme',
+    website: 'https://vuefn.fasu.dev',
   },
   source: {
     github: 'pyyupsk/vuefn',

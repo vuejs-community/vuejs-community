@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@scenoco-three/tools',
-  description: 'SceNoCo\'s tools: `scenoco check` (a .tsx scene only declares), the `scenoco()` Vite plugin, and the read/edit layer the editor uses on scene files.',
+  description: 'SceNoCo\'s tools set up for three.js: `scenoco check` (a .tsx scene only declares) and the `scenoco()` Vite plugin with the editor — `@scenoco/tools` with three\'s JSX runtime.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
