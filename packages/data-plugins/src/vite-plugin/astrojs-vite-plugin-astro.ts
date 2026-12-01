@@ -17,7 +17,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/withastro/astro',
     npm: 'https://www.npmjs.com/package/@astrojs/vite-plugin-astro',
-    website: 'https://astro.build',
+    website: 'https://www.npmjs.com/package/@astrojs/vite-plugin-astro',
   },
   source: {
     github: 'withastro/astro',

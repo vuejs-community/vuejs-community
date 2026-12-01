@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@mlut/plugins',
-  description: 'mlut plugins for Rollup, Vite and Webpack',
+  description: 'mlut plugins for Rollup, Vite, Webpack and Eleventy',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [
@@ -13,6 +13,8 @@ export default defineProjectMeta({
     'atomic css',
     'functional css',
     'utility-first',
+    'eleventy',
+    'eleventy-plugin',
     'plugin',
     'unplugin',
     'rollup',

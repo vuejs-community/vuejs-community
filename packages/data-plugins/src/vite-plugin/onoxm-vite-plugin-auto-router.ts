@@ -20,10 +20,12 @@ export default defineProjectMeta({
     'vue-router',
   ],
   links: {
+    github: 'https://github.com/onoxm/vite-plugin-auto-router',
     npm: 'https://www.npmjs.com/package/@onoxm/vite-plugin-auto-router',
-    website: 'https://gitee.com/onoxm/ono-auto-router',
+    website: 'https://onoxm.github.io/vite-plugin-auto-router/',
   },
   source: {
+    github: 'onoxm/vite-plugin-auto-router',
     npm: '@onoxm/vite-plugin-auto-router',
   },
 })

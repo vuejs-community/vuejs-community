@@ -19,7 +19,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/ersinkoc/i18n',
     npm: 'https://www.npmjs.com/package/@oxog/i18n-vite',
-    website: 'https://github.com/ersinkoc/i18n#readme',
+    website: 'https://github.com/ersinkoc/i18n/tree/main/packages/vite-plugin#readme',
   },
   source: {
     github: 'ersinkoc/i18n',

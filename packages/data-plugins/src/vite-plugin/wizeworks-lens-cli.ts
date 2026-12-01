@@ -18,12 +18,12 @@ export default defineProjectMeta({
     'cli',
   ],
   links: {
-    github: 'https://github.com/brandonkorous/wizelens',
+    github: 'https://github.com/wizeworksllc/wizelens',
     npm: 'https://www.npmjs.com/package/@wizeworks/lens-cli',
-    website: 'https://github.com/brandonkorous/wizelens#readme',
+    website: 'https://github.com/wizeworksllc/wizelens#readme',
   },
   source: {
-    github: 'brandonkorous/wizelens',
+    github: 'wizeworksllc/wizelens',
     npm: '@wizeworks/lens-cli',
   },
 })
