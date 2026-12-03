@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'tree-shaking',
   ],
   links: {
-    github: 'https://github.com/facebook/lexical',
+    github: 'https://github.com/meta/lexical',
     npm: 'https://www.npmjs.com/package/@lexical/compiler',
     website: 'https://lexical.dev/docs/packages/lexical-compiler',
   },
   source: {
-    github: 'facebook/lexical',
+    github: 'meta/lexical',
     npm: '@lexical/compiler',
   },
   stats: {
