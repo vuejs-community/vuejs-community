@@ -18,12 +18,12 @@ export default defineProjectMeta({
     'transform',
   ],
   links: {
-    github: 'https://github.com/theholocron/configs',
+    github: 'https://github.com/theholocron/holocron',
     npm: 'https://www.npmjs.com/package/@theholocron/rollup-plugin-transform-template',
-    website: 'https://github.com/theholocron/configs/tree/main/plugins/rollup-plugin-transform-template#readme',
+    website: 'https://docs.theholocron.dev/holocron/configs/rollup-plugin-transform-template/',
   },
   source: {
-    github: 'theholocron/configs',
+    github: 'theholocron/holocron',
     npm: '@theholocron/rollup-plugin-transform-template',
   },
   stats: {

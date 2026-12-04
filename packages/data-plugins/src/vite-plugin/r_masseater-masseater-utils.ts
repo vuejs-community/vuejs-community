@@ -12,6 +12,7 @@ export default defineProjectMeta({
     'actions',
     'claude-code',
     'cloudflare-workers',
+    'desktop',
     'effect',
     'elysia',
     'github-actions',
@@ -22,8 +23,10 @@ export default defineProjectMeta({
     'react',
     'tanstack-intent',
     'tanstack-start',
+    'tauri',
     'tracing',
     'vite-plugin',
+    'vite-plus',
     'vitest-plugin',
   ],
   links: {

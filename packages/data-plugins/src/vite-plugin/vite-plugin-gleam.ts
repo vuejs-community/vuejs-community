@@ -9,13 +9,9 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   tags: [
-    'bun',
-    'bunup',
     'vite',
     'gleam',
     'javascript',
-    'bun-plugin',
-    'bunup-plugin',
     'vite-plugin',
   ],
   links: {

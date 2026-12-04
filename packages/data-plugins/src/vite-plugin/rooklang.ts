@@ -20,6 +20,7 @@ export default defineProjectMeta({
     'concurrency',
     'web-workers',
     'vite-plugin',
+    'webpack-plugin',
     'web-components',
   ],
   links: {

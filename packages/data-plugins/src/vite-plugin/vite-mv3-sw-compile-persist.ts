@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-mv3-sw-compile-persist',
-  description: 'Vite Chrome MV3 background service worker state (variables & timers) across restarts — automatically, persist state across SW restarts via chrome.storage.session and chrome.alarms',
+  description: 'Vite plugin that persists Chrome MV3 background service worker state and timers across restarts; works with @crxjs/vite-plugin.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -11,6 +11,7 @@ export default defineProjectMeta({
   tags: [
     'vite',
     'vite-plugin',
+    'crxjs',
     'rollup',
     'chrome-extension',
     'browser-extension',
