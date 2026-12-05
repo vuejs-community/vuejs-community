@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@pixelmatters/toolbar-plugins',
-  description: 'Built-in plugins for @pixelmatters/toolbar: Layout Shifts, Interaction Timing, Runtime Errors, an Accessibility Audit, the design QA Inspector, PII Guard and Preview Identity, with Vite plugins for the build data they read. One subpath per plugin.',
+  description: 'Built-in plugins for @pixelmatters/toolbar: Layout Shifts, Interaction Timing, Runtime Errors, an Accessibility Audit, Tab order, Inclusive Preview, the design QA Inspector, Automation IDs, PII Guard and Preview Identity, with Vite plugins for the build d',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -10,16 +10,20 @@ export default defineProjectMeta({
   ],
   tags: [
     'accessibility',
+    'automation-ids',
     'axe',
     'cls',
     'design-qa',
     'devtools',
     'errors',
+    'focus-order',
     'inp',
     'inspector',
     'layout-shift',
     'pixelmatters',
+    'tab-order',
     'tanstack-intent',
+    'testid',
     'toolbar',
     'vite-plugin',
   ],

@@ -14,6 +14,7 @@ export default defineProjectMeta({
     'esm-shim',
     'npm',
     'modules',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

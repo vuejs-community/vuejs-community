@@ -15,6 +15,7 @@ export default defineProjectMeta({
     'multiple',
     'entry',
     'entries',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

@@ -17,6 +17,7 @@ export default defineProjectMeta({
     'wast',
     'wat',
     'emscripten',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

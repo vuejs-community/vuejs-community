@@ -17,9 +17,12 @@ export default defineProjectMeta({
     'ai',
   ],
   links: {
+    github: 'https://github.com/victorfrederiknielsen/onsite',
     npm: 'https://www.npmjs.com/package/@useonsite/vite',
+    website: 'https://github.com/victorfrederiknielsen/onsite#readme',
   },
   source: {
+    github: 'victorfrederiknielsen/onsite',
     npm: '@useonsite/vite',
   },
 })

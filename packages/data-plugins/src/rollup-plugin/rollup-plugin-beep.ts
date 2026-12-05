@@ -12,6 +12,7 @@ export default defineProjectMeta({
     'beep',
     'plugin',
     'rollup',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',
