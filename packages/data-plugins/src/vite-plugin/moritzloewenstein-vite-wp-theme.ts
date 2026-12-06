@@ -12,12 +12,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/MoritzLoewenstein/vite-wp-theme',
+    github: 'https://github.com/MoritzLoewenstein/vite-plugins',
     npm: 'https://www.npmjs.com/package/@moritzloewenstein/vite-wp-theme',
-    website: 'https://github.com/MoritzLoewenstein/vite-wp-theme#readme',
+    website: 'https://github.com/MoritzLoewenstein/vite-plugins#readme',
   },
   source: {
-    github: 'MoritzLoewenstein/vite-wp-theme',
+    github: 'MoritzLoewenstein/vite-plugins',
     npm: '@moritzloewenstein/vite-wp-theme',
   },
   stats: {

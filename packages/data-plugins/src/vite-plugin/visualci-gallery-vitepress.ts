@@ -9,12 +9,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   tags: [
-    'vitepress',
-    'vite-plugin',
-    'vue',
-    'screenshots',
     'gallery',
+    'screenshots',
     'visualci',
+    'vite-plugin',
+    'vitepress',
+    'vue',
   ],
   links: {
     github: 'https://github.com/DocSpring/visualci',

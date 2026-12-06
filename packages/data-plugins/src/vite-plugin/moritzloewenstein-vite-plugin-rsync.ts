@@ -12,12 +12,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/MoritzLoewenstein/vite-plugin-rsync',
+    github: 'https://github.com/MoritzLoewenstein/vite-plugins',
     npm: 'https://www.npmjs.com/package/@moritzloewenstein/vite-plugin-rsync',
-    website: 'https://github.com/MoritzLoewenstein/vite-plugin-rsync#readme',
+    website: 'https://github.com/MoritzLoewenstein/vite-plugins#readme',
   },
   source: {
-    github: 'MoritzLoewenstein/vite-plugin-rsync',
+    github: 'MoritzLoewenstein/vite-plugins',
     npm: '@moritzloewenstein/vite-plugin-rsync',
   },
   stats: {

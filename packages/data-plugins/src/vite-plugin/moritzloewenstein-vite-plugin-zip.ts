@@ -12,12 +12,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/MoritzLoewenstein/vite-plugin-zip',
+    github: 'https://github.com/MoritzLoewenstein/vite-plugins',
     npm: 'https://www.npmjs.com/package/@moritzloewenstein/vite-plugin-zip',
-    website: 'https://github.com/MoritzLoewenstein/vite-plugin-zip#readme',
+    website: 'https://github.com/MoritzLoewenstein/vite-plugins#readme',
   },
   source: {
-    github: 'MoritzLoewenstein/vite-plugin-zip',
+    github: 'MoritzLoewenstein/vite-plugins',
     npm: '@moritzloewenstein/vite-plugin-zip',
   },
   stats: {

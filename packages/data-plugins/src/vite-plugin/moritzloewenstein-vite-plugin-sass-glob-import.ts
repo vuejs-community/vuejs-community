@@ -14,12 +14,12 @@ export default defineProjectMeta({
     'sass',
   ],
   links: {
-    github: 'https://github.com/MoritzLoewenstein/vite-plugin-sass-glob-import',
+    github: 'https://github.com/MoritzLoewenstein/vite-plugins',
     npm: 'https://www.npmjs.com/package/@moritzloewenstein/vite-plugin-sass-glob-import',
-    website: 'https://github.com/MoritzLoewenstein/vite-plugin-sass-glob-import#readme',
+    website: 'https://github.com/MoritzLoewenstein/vite-plugins#readme',
   },
   source: {
-    github: 'MoritzLoewenstein/vite-plugin-sass-glob-import',
+    github: 'MoritzLoewenstein/vite-plugins',
     npm: '@moritzloewenstein/vite-plugin-sass-glob-import',
   },
   stats: {
