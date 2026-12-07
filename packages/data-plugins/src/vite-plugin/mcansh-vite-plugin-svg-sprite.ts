@@ -17,10 +17,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
+    github: 'https://github.com/mcansh/vite-plugin-svg-sprite',
     npm: 'https://www.npmjs.com/package/@mcansh/vite-plugin-svg-sprite',
-    website: 'https://github.com/mcansh/vite-plugin-svg-sprite#readme',
+    website: 'https://sprite.mcan.sh',
   },
   source: {
+    github: 'mcansh/vite-plugin-svg-sprite',
     npm: '@mcansh/vite-plugin-svg-sprite',
   },
 })

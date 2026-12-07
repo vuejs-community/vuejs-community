@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'laravel-rust-wasm',
-  description: 'Run a Laravel Rust app, compiled to WebAssembly (WASIX), in the browser.',
+  description: 'Run a Laravel Rust app directly in the browser using WebAssembly.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

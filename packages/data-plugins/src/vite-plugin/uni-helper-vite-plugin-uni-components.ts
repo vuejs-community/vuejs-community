@@ -11,6 +11,8 @@ export default defineProjectMeta({
   tags: [
     'uniapp',
     'uni-app',
+    'uniappx',
+    'uni-app-x',
     'component',
     'components',
     'vite-plugin',

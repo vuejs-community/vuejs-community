@@ -28,7 +28,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/parlajs/parla',
     npm: 'https://www.npmjs.com/package/@parlajs/compiler',
-    website: 'https://github.com/parlajs/parla',
+    website: 'https://parlajs.github.io/parla/core/cli/',
   },
   source: {
     github: 'parlajs/parla',
