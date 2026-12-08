@@ -16,7 +16,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/lxsmnsyc/solid-styled',
     npm: 'https://www.npmjs.com/package/unplugin-solid-styled',
-    website: 'https://github.com/lxsmnsyc/solid-styled/tree/main/packages/unplugin',
+    website: 'https://solid-styled.pages.dev',
   },
   source: {
     github: 'lxsmnsyc/solid-styled',

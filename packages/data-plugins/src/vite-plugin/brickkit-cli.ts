@@ -13,7 +13,6 @@ export default defineProjectMeta({
     'bun',
     'cli',
     'dev-server',
-    'elysia',
     'openapi-generator',
     'typed-client',
     'vite-plugin',

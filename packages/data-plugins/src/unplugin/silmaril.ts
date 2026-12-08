@@ -18,7 +18,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/lxsmnsyc/silmaril',
     npm: 'https://www.npmjs.com/package/silmaril',
-    website: 'https://silmaril-docs.vercel.app/',
+    website: 'https://silmaril-docs.pages.dev/',
   },
   source: {
     github: 'lxsmnsyc/silmaril',

@@ -24,7 +24,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/Xenossolitarius/mariner',
     npm: 'https://www.npmjs.com/package/mariner-fe',
-    website: 'https://github.com/Xenossolitarius/mariner#readme',
+    website: 'https://xenossolitarius.github.io/mariner/',
   },
   source: {
     github: 'Xenossolitarius/mariner',

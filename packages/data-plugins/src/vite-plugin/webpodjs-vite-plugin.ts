@@ -15,12 +15,12 @@ export default defineProjectMeta({
     'cross-origin-isolation',
   ],
   links: {
-    github: 'https://github.com/mirrorange/webpod',
+    github: 'https://github.com/webpodjs/webpod',
     npm: 'https://www.npmjs.com/package/@webpodjs/vite-plugin',
-    website: 'https://github.com/mirrorange/webpod/tree/main/packages/vite-plugin#readme',
+    website: 'https://github.com/webpodjs/webpod/tree/main/packages/vite-plugin#readme',
   },
   source: {
-    github: 'mirrorange/webpod',
+    github: 'webpodjs/webpod',
     npm: '@webpodjs/vite-plugin',
   },
 })

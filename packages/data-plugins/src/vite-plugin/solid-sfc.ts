@@ -16,7 +16,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/lxsmnsyc/solid-sfc',
     npm: 'https://www.npmjs.com/package/solid-sfc',
-    website: 'https://github.com/lxsmnsyc/solid-sfc/tree/main/packages/solid-sfc',
+    website: 'https://solid-sfc.pages.dev',
   },
   source: {
     github: 'lxsmnsyc/solid-sfc',
