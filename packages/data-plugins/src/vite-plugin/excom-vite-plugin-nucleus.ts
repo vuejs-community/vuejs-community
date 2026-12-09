@@ -11,6 +11,7 @@ export default defineProjectMeta({
   tags: [
     'vite-plugin-nucleus',
     'tool',
+    'nucleus-stack',
     'vite-plugin',
     'nucleus',
     'static-site',
@@ -19,7 +20,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/excom-dev/nucleus',
     npm: 'https://www.npmjs.com/package/@excom/vite-plugin-nucleus',
-    website: 'https://github.com/excom-dev/nucleus/tree/main/packages/vite-plugin-nucleus/support/docs/README.md',
+    website: 'https://nucleus.excom.dev/packages/vite-plugin-nucleus',
   },
   source: {
     github: 'excom-dev/nucleus',

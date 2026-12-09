@@ -20,7 +20,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/sebastian-software/ferrolink',
     npm: 'https://www.npmjs.com/package/ferrolink',
-    website: 'https://sebastian-software.github.io/ferrolink/',
+    website: 'https://ferrolink.dev/',
   },
   source: {
     github: 'sebastian-software/ferrolink',

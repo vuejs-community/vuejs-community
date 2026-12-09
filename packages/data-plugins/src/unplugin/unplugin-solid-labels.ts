@@ -18,7 +18,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/lxsmnsyc/solid-labels',
     npm: 'https://www.npmjs.com/package/unplugin-solid-labels',
-    website: 'https://github.com/lxsmnsyc/solid-labels/tree/main/packages/unplugin',
+    website: 'https://solid-labels.pages.dev/docs/getting-started',
   },
   source: {
     github: 'lxsmnsyc/solid-labels',

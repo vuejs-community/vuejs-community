@@ -12,11 +12,15 @@ export default defineProjectMeta({
     'jay',
     'secure',
     'vite-plugin',
+    'jay-stack',
   ],
   links: {
+    github: 'https://github.com/jay-framework/jay',
     npm: 'https://www.npmjs.com/package/@jay-framework/vite-plugin',
+    website: 'https://jay-framework.dev',
   },
   source: {
+    github: 'jay-framework/jay',
     npm: '@jay-framework/vite-plugin',
   },
   stats: {

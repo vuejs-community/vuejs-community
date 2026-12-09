@@ -12,11 +12,15 @@ export default defineProjectMeta({
     'jay',
     'secure',
     'rollup-plugin',
+    'jay-stack',
   ],
   links: {
+    github: 'https://github.com/jay-framework/jay',
     npm: 'https://www.npmjs.com/package/@jay-framework/rollup-plugin',
+    website: 'https://jay-framework.dev',
   },
   source: {
+    github: 'jay-framework/jay',
     npm: '@jay-framework/rollup-plugin',
   },
   stats: {

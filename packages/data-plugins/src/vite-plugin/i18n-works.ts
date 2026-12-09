@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'i18n-works',
-  description: 'Build-time AI localization for strings marked with t() in React, Preact, Solid, Svelte and Astro applications',
+  description: 'Bundler-independent AI localization for strings marked with t(). Plugins for Vite, Bun, esbuild, Rollup, webpack and rspack, with adapters for Svelte and Astro sources',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -11,17 +11,23 @@ export default defineProjectMeta({
   tags: [
     'ai',
     'astro',
+    'bun',
+    'bundler',
+    'esbuild',
     'i18n',
     'internationalization',
     'localization',
     'preact',
     'react',
     'rolldown',
+    'rollup',
+    'rspack',
     'solid',
     'svelte',
     'translation',
     'vite',
     'vite-plugin',
+    'webpack',
   ],
   links: {
     github: 'https://github.com/rand0mC0d3r/i18n-works',
