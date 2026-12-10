@@ -25,7 +25,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/jasonsdevspace/design-kit',
     npm: 'https://www.npmjs.com/package/@jasonsdevspace/design-kit',
-    website: 'https://github.com/jasonsdevspace/design-kit/tree/main/packages/design-kit#readme',
+    website: 'https://design-kit.dev/',
   },
   source: {
     github: 'jasonsdevspace/design-kit',

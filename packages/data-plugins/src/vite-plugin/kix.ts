@@ -22,7 +22,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/Generalsimus/KIX',
     npm: 'https://www.npmjs.com/package/kix',
-    website: 'https://kixdev.io/',
+    website: 'https://generalsimus.github.io/KIX.Doc/',
   },
   source: {
     github: 'Generalsimus/KIX',

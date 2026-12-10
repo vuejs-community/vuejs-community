@@ -17,7 +17,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/joegaudet/switchyard',
     npm: 'https://www.npmjs.com/package/@switchyard-ts/cli',
-    website: 'https://joegaudet.com/switchyard/',
+    website: 'https://ember-workbench.dev/switchyard/',
   },
   source: {
     github: 'joegaudet/switchyard',

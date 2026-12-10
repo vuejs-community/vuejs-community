@@ -15,6 +15,7 @@ export default defineProjectMeta({
     'typescript',
     'flow',
     'jsx',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

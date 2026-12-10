@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'i18n-works',
-  description: 'Bundler-independent AI localization for strings marked with t(). Plugins for Vite, Bun, esbuild, Rollup, webpack and rspack, with adapters for Svelte and Astro sources',
+  description: 'Bundler-independent AI localization for strings marked with t(). Plugins for Vite, Bun, esbuild, Rollup, webpack and rspack, with adapters for Svelte, Vue and Astro sources',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -27,6 +27,7 @@ export default defineProjectMeta({
     'translation',
     'vite',
     'vite-plugin',
+    'vue',
     'webpack',
   ],
   links: {

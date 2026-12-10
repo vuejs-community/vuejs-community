@@ -11,11 +11,16 @@ export default defineProjectMeta({
   tags: [
     'stylelint',
     'vite-plugin',
+    'vite',
+    'plugin',
+    'linter',
+    'css',
+    'lint',
   ],
   links: {
     github: 'https://github.com/ModyQyW/vite-plugin-stylelint',
     npm: 'https://www.npmjs.com/package/vite-plugin-stylelint',
-    website: 'https://github.com/ModyQyW/vite-plugin-stylelint',
+    website: 'https://vite-plugin-stylelint.modyqyw.top',
   },
   source: {
     github: 'ModyQyW/vite-plugin-stylelint',

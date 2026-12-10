@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'rolldown-plugin-remove-export',
-  description: '',
+  description: 'A Rolldown/Rollup plugin to remove trailing export statements from a bundled file',
   icon: 'logos:rolldown-icon',
   category: 'plugin',
   types: [
@@ -10,8 +10,13 @@ export default defineProjectMeta({
   ],
   tags: [
     'rolldown',
-    'export',
     'rolldown-plugin',
+    'rollup',
+    'rollup-plugin',
+    'export',
+    'remove-export',
+    'clasp',
+    'google-apps-script',
   ],
   links: {
     github: 'https://github.com/luthpg/rolldown-plugin-remove-export',

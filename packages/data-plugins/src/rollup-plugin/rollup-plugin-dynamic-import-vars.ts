@@ -18,6 +18,7 @@ export default defineProjectMeta({
     'string',
     'concatenation',
     'interpolation',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

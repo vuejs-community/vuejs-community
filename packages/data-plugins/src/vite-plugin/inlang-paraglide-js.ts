@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@inlang/paraglide-js',
-  description: '[![NPM Downloads](https://img.shields.io/npm/dw/%40inlang%2Fparaglide-js?logo=npm&logoColor=red&label=npm%20downloads)](https://www.npmjs.com/package/@inlang/paraglide-js) [![GitHub Issues](https://img.shields.io/github/issues-closed/opral/paraglide-js?lo',
+  description: 'Compiler-first i18n for React, TanStack Start, SvelteKit, Next.js, Astro, and any Vite app. Type-safe message functions, tree-shakable translations, and first-class SSR. Maintained by General Translation.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -35,6 +35,19 @@ export default defineProjectMeta({
     'vite',
     'vite-plugin',
     'rollup-plugin',
+    'typescript',
+    'typesafe i18n',
+    'i18n compiler',
+    'tree-shaking',
+    'sveltekit i18n',
+    'tanstack start i18n',
+    'react i18n',
+    'vue i18n',
+    'ssr',
+    'messageformat',
+    'plurals',
+    'ai translation',
+    'machine translation',
   ],
   links: {
     github: 'https://github.com/generaltranslation/paraglide-js',

@@ -13,6 +13,7 @@ export default defineProjectMeta({
     'modules',
     'debugging',
     'javascript',
+    'rollup-plugin',
   ],
   links: {
     github: 'https://github.com/rollup/plugins',

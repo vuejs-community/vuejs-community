@@ -20,12 +20,12 @@ export default defineProjectMeta({
     'woff2',
   ],
   links: {
-    github: 'https://github.com/xLanStar/vite-plugin-subfont',
+    github: 'https://github.com/xlanstar/vite-plugin-subfont',
     npm: 'https://www.npmjs.com/package/vite-plugin-subfont',
-    website: 'https://github.com/xLanStar/vite-plugin-subfont#readme',
+    website: 'https://github.com/xlanstar/vite-plugin-subfont#readme',
   },
   source: {
-    github: 'xLanStar/vite-plugin-subfont',
+    github: 'xlanstar/vite-plugin-subfont',
     npm: 'vite-plugin-subfont',
   },
 })
