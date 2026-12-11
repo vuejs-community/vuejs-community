@@ -17,6 +17,7 @@ export default defineProjectMeta({
     'permissions',
     'app-blocks',
     'events',
+    'shopper-currency',
     'configuration',
   ],
   links: {

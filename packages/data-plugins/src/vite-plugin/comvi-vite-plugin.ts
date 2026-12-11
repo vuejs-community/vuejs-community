@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@comvi/vite-plugin',
-  description: 'Vite plugin for Comvi — auto-generates TypeScript types from local translation files',
+  description: 'Vite plugin for Comvi: writes the typed-keys declaration from your translation JSON at dev and build time',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -20,7 +20,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/comvi-io/comvi-js',
     npm: 'https://www.npmjs.com/package/@comvi/vite-plugin',
-    website: 'https://comvi.io',
+    website: 'https://comvi.io/docs/i18n/plugins/vite-plugin',
   },
   source: {
     github: 'comvi-io/comvi-js',

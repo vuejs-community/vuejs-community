@@ -1,0 +1,46 @@
+import { defineProjectMeta } from '@vuejs-community/schema'
+
+export default defineProjectMeta({
+  name: '@deltabox/toolchain',
+  description: 'A superset of Vite+ with rich extras: project synchronization, config generator, tsconfig management, MCP server, CI and changelog automation, providers, catalogs and a VS Code extension. Use it as a Vite plugin or standalone.',
+  icon: 'logos:vite-icon',
+  category: 'plugin',
+  types: [
+    'vite-plugin',
+  ],
+  tags: [
+    'tooling',
+    'cli',
+    'monorepo',
+    'tsconfig',
+    'codegen',
+    'tsdown',
+    'linter',
+    'formatter',
+    'oxc',
+    'vite-plugin',
+    'vscode-extension',
+    'changelog',
+    'scaffold',
+    'docker',
+    'container',
+    'extension',
+    'zod',
+    'types',
+    'markdown',
+    'environment',
+    'variables',
+    'configuration',
+    'settings',
+    'dbx',
+  ],
+  links: {
+    github: 'https://github.com/deltabox-studio/toolchain',
+    npm: 'https://www.npmjs.com/package/@deltabox/toolchain',
+    website: 'https://toolchain.dbx.studio',
+  },
+  source: {
+    github: 'deltabox-studio/toolchain',
+    npm: '@deltabox/toolchain',
+  },
+})

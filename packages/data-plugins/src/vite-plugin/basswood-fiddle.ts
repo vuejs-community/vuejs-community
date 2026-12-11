@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@basswood/fiddle',
-  description: 'Fiddle in your app: the Vite plugin (the toolbar\'s tag, source tags, stories), stories of components and flows reviewed with comments, the toolbar for React or any page, and the `fiddle` CLI that publishes stories to fiddle.page.',
+  description: 'Fiddle from your app and your terminal: the Vite plugin and the toolbar for your running app, mocks for prototypes, and the `fiddle` CLI that publishes folders, files and prototypes to Fiddle.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -10,9 +10,10 @@ export default defineProjectMeta({
   ],
   tags: [
     'fiddle',
-    'stories',
     'review',
     'comments',
+    'publish',
+    'prototype',
     'vite-plugin',
     'react',
     'msw',
@@ -20,7 +21,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/nicmeriano/nickmeriano.com',
     npm: 'https://www.npmjs.com/package/@basswood/fiddle',
-    website: 'https://fiddle.fyi/docs/stories',
+    website: 'https://docs.fiddle.fyi/cli',
   },
   source: {
     github: 'nicmeriano/nickmeriano.com',

@@ -19,7 +19,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/joegaudet/till',
     npm: 'https://www.npmjs.com/package/@till-ts/vite',
-    website: 'https://joegaudet.com/till/',
+    website: 'https://ember-workbench.dev/till/',
   },
   source: {
     github: 'joegaudet/till',

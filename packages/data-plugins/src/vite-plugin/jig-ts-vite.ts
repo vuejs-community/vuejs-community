@@ -17,7 +17,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/joegaudet/jig',
     npm: 'https://www.npmjs.com/package/@jig-ts/vite',
-    website: 'https://joegaudet.com/jig/',
+    website: 'https://ember-workbench.dev/jig/',
   },
   source: {
     github: 'joegaudet/jig',

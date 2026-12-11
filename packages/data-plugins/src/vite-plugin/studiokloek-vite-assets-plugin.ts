@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@studiokloek/vite-assets-plugin',
-  description: 'Vite plugin and CLI that packs sprites, sounds and fonts from tagged asset directories.',
+  description: 'Vite plugin and CLI that packs sprites, sounds, fonts and Spine exports from tagged asset directories.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -16,6 +16,9 @@ export default defineProjectMeta({
     'texturepacker',
     'sounds',
     'ffmpeg',
+    'fonts',
+    'woff2',
+    'spine',
     'assets',
   ],
   links: {

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@animus-ui/unplugin',
-  description: 'Animus transform host for non-plugin bundlers — unplugin-based rollup/esbuild/rspack/webpack entry points over the one extraction session',
+  description: 'Animus static CSS extraction for rollup, esbuild, rspack and webpack',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [
