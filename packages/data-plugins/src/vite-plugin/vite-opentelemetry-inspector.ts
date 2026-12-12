@@ -17,11 +17,14 @@ export default defineProjectMeta({
     'otel',
     'tracing',
     'observability',
+    'metrics',
+    'logs',
+    'diagnostics',
   ],
   links: {
     github: 'https://github.com/lutejka/vite-opentelemetry-inspector',
     npm: 'https://www.npmjs.com/package/vite-opentelemetry-inspector',
-    website: 'https://github.com/lutejka/vite-opentelemetry-inspector#readme',
+    website: 'https://github.com/lutejka/vite-opentelemetry-inspector',
   },
   source: {
     github: 'lutejka/vite-opentelemetry-inspector',

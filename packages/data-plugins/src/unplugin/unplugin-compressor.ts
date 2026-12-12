@@ -16,6 +16,7 @@ export default defineProjectMeta({
     'unplugin',
     'vite-plugin',
     'rollup-plugin',
+    'rolldown-plugin',
     'webpack-plugin',
     'rspack-plugin',
     'esbuild-plugin',
@@ -24,7 +25,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/compressor-app/unplugin-compressor',
     npm: 'https://www.npmjs.com/package/unplugin-compressor',
-    website: 'https://compressor.app/integrations',
+    website: 'https://compressor.app/integrations/vite',
   },
   source: {
     github: 'compressor-app/unplugin-compressor',

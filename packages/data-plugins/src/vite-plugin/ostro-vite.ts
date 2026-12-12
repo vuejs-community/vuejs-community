@@ -15,12 +15,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/ostrojs/ostro-vite',
+    github: 'https://github.com/ostrojs/vite',
     npm: 'https://www.npmjs.com/package/@ostro/vite',
     website: 'https://github.com/ostrojs/ostro-vite#readme',
   },
   source: {
-    github: 'ostrojs/ostro-vite',
+    github: 'ostrojs/vite',
     npm: '@ostro/vite',
   },
 })

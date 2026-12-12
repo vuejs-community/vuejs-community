@@ -17,6 +17,7 @@ export default defineProjectMeta({
     'rollup-plugin',
     'vite-plugin',
     'esbuild-plugin',
+    'eslint-plugin',
     'jest',
     'dead-code-elimination',
   ],
