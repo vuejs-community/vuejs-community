@@ -15,11 +15,15 @@ export default defineProjectMeta({
     'vite',
     'vite-plugin',
     'docs',
+    'playground',
+    'live-demo',
+    'typescript',
+    'esm',
   ],
   links: {
     github: 'https://github.com/pan-Z2l0aHVi/mono',
     npm: 'https://www.npmjs.com/package/@greypan/codeblock-sandbox',
-    website: 'https://github.com/pan-Z2l0aHVi/mono#readme',
+    website: 'https://pan-z2l0ahvi.github.io/mono/dev-kit-demo/codeblock-sandbox/getting-started',
   },
   source: {
     github: 'pan-Z2l0aHVi/mono',

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@arbol-ai/maximus',
-  description: 'Maximus: define a service once and serve it over HTTP, MCP and Worker RPC on Cloudflare Workers, configured in vite.config.ts, with its OpenAPI and CLI.',
+  description: 'Build a typed API, MCP tools and a TanStack Router app on one Cloudflare Worker.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
