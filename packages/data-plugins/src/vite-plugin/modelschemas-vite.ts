@@ -16,12 +16,12 @@ export default defineProjectMeta({
     'schemas',
   ],
   links: {
-    github: 'https://github.com/TanStack/modelschemas',
+    github: 'https://github.com/TanStack/schemas',
     npm: 'https://www.npmjs.com/package/@modelschemas/vite',
     website: 'https://modelschemas.com',
   },
   source: {
-    github: 'TanStack/modelschemas',
+    github: 'TanStack/schemas',
     npm: '@modelschemas/vite',
   },
   stats: {

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@ai-i18n/vite',
-  description: 'AI-powered i18n plugin for Vite with source-text extraction and browser runtime localization.',
+  description: 'AI-Agent-first i18n plugin for Vite 8+ with static source-text extraction and browser runtime localization.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -10,6 +10,8 @@ export default defineProjectMeta({
   ],
   tags: [
     'ai-i18n',
+    'ai-agent',
+    'agent-skills',
     'ai',
     'i18n',
     'internationalization',

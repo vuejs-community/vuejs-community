@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-autojs6',
-  description: 'AutoJs6 的 Vite 构建插件: TypeScript + ESM → 单文件脚本, 类型提示来自 @sm003/autojs6-dts',
+  description: 'AutoJs6 的 Vite 构建插件: TypeScript + ESM → 单文件脚本',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -11,9 +11,7 @@ export default defineProjectMeta({
   tags: [
     'autojs',
     'autojs6',
-    'vite',
     'vite-plugin',
-    'rhino',
     'typescript',
   ],
   links: {

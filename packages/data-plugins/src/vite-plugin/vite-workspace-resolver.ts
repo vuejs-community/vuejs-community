@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'typescript',
   ],
   links: {
-    github: 'https://github.com/arnaud-zg/packages',
+    github: 'https://github.com/arnaud-zg/js-packages',
     npm: 'https://www.npmjs.com/package/vite-workspace-resolver',
-    website: 'https://github.com/arnaud-zg/packages/tree/main/packages/vite-workspace-resolver#readme',
+    website: 'https://github.com/arnaud-zg/js-packages/tree/main/packages/vite-workspace-resolver#readme',
   },
   source: {
-    github: 'arnaud-zg/packages',
+    github: 'arnaud-zg/js-packages',
     npm: 'vite-workspace-resolver',
   },
 })
