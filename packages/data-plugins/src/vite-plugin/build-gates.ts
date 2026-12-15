@@ -14,6 +14,7 @@ export default defineProjectMeta({
     'feature-flags',
     'environments',
     'webpack-plugin',
+    'rspack-plugin',
     'rollup-plugin',
     'vite-plugin',
     'esbuild-plugin',

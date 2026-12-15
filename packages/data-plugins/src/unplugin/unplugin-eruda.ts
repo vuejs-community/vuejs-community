@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'unplugin-eruda',
-  description: 'Inject the eruda mobile debugger into HTML with multi-CDN fallback loading. Works with Vite and Rsbuild/Rspack via unplugin.',
+  description: 'Inject the eruda mobile debugger into HTML with multi-CDN fallback loading. Works with Vite, Rsbuild/Rspack, webpack and Farm via unplugin.',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [
@@ -10,13 +10,18 @@ export default defineProjectMeta({
   ],
   tags: [
     'eruda',
+    'farm',
+    'farm-plugin',
     'mobile-debug',
     'rsbuild',
+    'rsbuild-plugin',
     'rspack',
     'rspack-plugin',
     'unplugin',
     'vite',
     'vite-plugin',
+    'webpack',
+    'webpack-plugin',
   ],
   links: {
     github: 'https://github.com/coderwyd/unplugin-eruda',

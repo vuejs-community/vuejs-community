@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-crystal',
-  description: 'Vite plugin for Crystal backends (vite-crystal) — automatic hot file, manifest, template refresh, and SRI',
+  description: 'Vite plugin for Crystal apps using vite-crystal. Sets up manifest builds, public/hot, template reloads, and SRI.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

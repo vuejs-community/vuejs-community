@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@react-live-view/vite',
-  description: 'Vite development-server integration for React Live View applications.',
+  description: 'Vite integration for React Live View applications.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
