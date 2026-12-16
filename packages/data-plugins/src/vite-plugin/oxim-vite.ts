@@ -14,12 +14,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/tobynguyen-works/oxim',
+    github: 'https://github.com/phi-industries/oxim',
     npm: 'https://www.npmjs.com/package/@oxim/vite',
-    website: 'https://github.com/tobynguyen-works/oxim#readme',
+    website: 'https://github.com/phi-industries/oxim#readme',
   },
   source: {
-    github: 'tobynguyen-works/oxim',
+    github: 'phi-industries/oxim',
     npm: '@oxim/vite',
   },
 })

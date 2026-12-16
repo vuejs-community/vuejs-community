@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'i18n-works',
-  description: 'Bundler-independent AI localization for strings marked with t(). Plugins for Vite, Bun, esbuild, Rollup, webpack and rspack, with adapters for Svelte, Vue and Astro sources',
+  description: 'Bundler-independent AI localization for strings marked with t(). Plugins for Vite, Bun, esbuild, Parcel 2, Rollup, rspack, Turbopack and webpack, with adapters for Svelte, Vue and Astro sources',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -17,6 +17,8 @@ export default defineProjectMeta({
     'i18n',
     'internationalization',
     'localization',
+    'parcel',
+    'parcel2',
     'preact',
     'react',
     'rolldown',
@@ -25,6 +27,7 @@ export default defineProjectMeta({
     'solid',
     'svelte',
     'translation',
+    'turbopack',
     'vite',
     'vite-plugin',
     'vue',
@@ -33,7 +36,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/rand0mC0d3r/i18n-works',
     npm: 'https://www.npmjs.com/package/i18n-works',
-    website: 'https://github.com/rand0mC0d3r/i18n-works#readme',
+    website: 'https://www.i18n-works.com/',
   },
   source: {
     github: 'rand0mC0d3r/i18n-works',

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@i18n-works/unplugin',
-  description: 'Bundler-neutral i18n-works build logic built on unplugin, shared by the Vite, esbuild, Rollup, webpack and rspack plugins',
+  description: 'Bundler-neutral i18n-works build logic built on unplugin, shared by the Vite, Bun, esbuild, Parcel 2, Rollup, rspack, Turbopack and webpack plugins',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [
@@ -14,9 +14,11 @@ export default defineProjectMeta({
     'i18n',
     'internationalization',
     'localization',
+    'parcel',
     'rollup',
     'rspack',
     'translation',
+    'turbopack',
     'unplugin',
     'vite',
     'webpack',

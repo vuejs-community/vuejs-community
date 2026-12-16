@@ -12,6 +12,8 @@ export default defineProjectMeta({
     'convex',
     'vite',
     'vite-plugin',
+    'local-development',
+    'dev-server',
   ],
   links: {
     github: 'https://github.com/stickerdaniel/convex-vite',
