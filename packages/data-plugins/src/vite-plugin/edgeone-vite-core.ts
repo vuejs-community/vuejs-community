@@ -16,9 +16,12 @@ export default defineProjectMeta({
     'core',
   ],
   links: {
+    github: 'https://github.com/TencentEdgeOne/vite-adapter',
     npm: 'https://www.npmjs.com/package/@edgeone/vite-core',
+    website: 'https://github.com/TencentEdgeOne/vite-adapter#readme',
   },
   source: {
+    github: 'TencentEdgeOne/vite-adapter',
     npm: '@edgeone/vite-core',
   },
   stats: {

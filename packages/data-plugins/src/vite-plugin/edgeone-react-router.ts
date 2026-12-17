@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@edgeone/react-router',
-  description: 'EdgeOne adapter for React Router v7 framework',
+  description: 'EdgeOne adapter for React Router v7 / v8 framework',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -17,9 +17,12 @@ export default defineProjectMeta({
     'ssr',
   ],
   links: {
+    github: 'https://github.com/TencentEdgeOne/vite-adapter',
     npm: 'https://www.npmjs.com/package/@edgeone/react-router',
+    website: 'https://github.com/TencentEdgeOne/vite-adapter#readme',
   },
   source: {
+    github: 'TencentEdgeOne/vite-adapter',
     npm: '@edgeone/react-router',
   },
   stats: {
