@@ -1,7 +1,7 @@
 import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
-  name: '@krmax44/vuepo',
+  name: '@vuepo/core',
   description: 'Modern gettext implementation with support for JavaScript, TypeScript, Vue and Vite',
   icon: 'logos:vite-icon',
   category: 'plugin',
@@ -18,10 +18,10 @@ export default defineProjectMeta({
   ],
   links: {
     github: 'https://github.com/krmax44/vuepo',
-    npm: 'https://www.npmjs.com/package/@krmax44/vuepo',
+    npm: 'https://www.npmjs.com/package/@vuepo/core',
   },
   source: {
     github: 'krmax44/vuepo',
-    npm: '@krmax44/vuepo',
+    npm: '@vuepo/core',
   },
 })

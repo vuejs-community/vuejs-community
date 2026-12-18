@@ -16,12 +16,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/stylecent/stylecentcss',
+    github: 'https://github.com/stylecent/stylecentcss.com',
     npm: 'https://www.npmjs.com/package/@stylecent/vite',
     website: 'https://stylecentcss.com',
   },
   source: {
-    github: 'stylecent/stylecentcss',
+    github: 'stylecent/stylecentcss.com',
     npm: '@stylecent/vite',
   },
 })

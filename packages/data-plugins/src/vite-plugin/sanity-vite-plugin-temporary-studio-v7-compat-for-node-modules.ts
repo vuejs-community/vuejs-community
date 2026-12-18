@@ -11,6 +11,7 @@ export default defineProjectMeta({
   tags: [
     'sanity',
     'sanity-io',
+    'sanity-studio-plugin',
     'studio',
     'vite',
     'vite-plugin',

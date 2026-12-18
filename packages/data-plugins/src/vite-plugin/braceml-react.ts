@@ -20,7 +20,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/pavlovt/braceml',
     npm: 'https://www.npmjs.com/package/@braceml/react',
-    website: 'https://github.com/pavlovt/braceml#readme',
+    website: 'https://pavlovt.github.io/braceml/',
   },
   source: {
     github: 'pavlovt/braceml',

@@ -14,6 +14,7 @@ export default defineProjectMeta({
     'unplugin',
     'vite',
     'webpack',
+    'rsbuild',
     'rspack',
     'esbuild',
     'farm',

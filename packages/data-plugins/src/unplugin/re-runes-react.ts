@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@re-runes/react',
-  description: 'Svelte 5 runes for React and Next.js: $state, $derived and $effect',
+  description: 'Svelte 5 runes for React, Vue and Angular: $state, $derived and $effect',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [

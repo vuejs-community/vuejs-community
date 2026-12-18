@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@srivarsank/glide',
-  description: 'Glide — Code-native visual design tool. Edit your React/Vue/Svelte/Astro app visually and write back to source.',
+  description: 'Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) & Next.js. Edit live UI & Tailwind CSS visually, write splice-only AST diffs to source, with an 18-tool MCP server for Claude Code & Cursor.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -22,11 +22,17 @@ export default defineProjectMeta({
     'wysiwyg',
     'design-mode',
     'devtools',
+    'nextjs',
+    'tailwindcss',
+    'mcp',
+    'mcp-server',
+    'claude-code',
+    'cursor',
   ],
   links: {
     github: 'https://github.com/SrivarsanK/Glide',
     npm: 'https://www.npmjs.com/package/@srivarsank/glide',
-    website: 'https://github.com/SrivarsanK/Glide#readme',
+    website: 'https://www.glidesrc.com',
   },
   source: {
     github: 'SrivarsanK/Glide',

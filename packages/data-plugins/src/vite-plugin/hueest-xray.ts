@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@hueest/xray',
-  description: 'Auto-captured skeleton loading screens for Vite — capture the structure, ship the plate.',
+  description: 'A framework to capture and preview lightweight, responsive skeleton screens right in your app.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

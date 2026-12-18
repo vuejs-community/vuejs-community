@@ -1,7 +1,7 @@
 import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
-  name: '@zetafield/flux',
+  name: '@terriblywise/flux',
   description: 'The native web, powered by Vite. Write Markdown and HTML; Flux turns them into pages and Vite does the rest.',
   icon: 'logos:vite-icon',
   category: 'plugin',
@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'ssg',
   ],
   links: {
-    github: 'https://github.com/zetafield/flux',
-    npm: 'https://www.npmjs.com/package/@zetafield/flux',
-    website: 'https://github.com/zetafield/flux#readme',
+    github: 'https://github.com/terriblywise/flux',
+    npm: 'https://www.npmjs.com/package/@terriblywise/flux',
+    website: 'https://github.com/terriblywise/flux#readme',
   },
   source: {
-    github: 'zetafield/flux',
-    npm: '@zetafield/flux',
+    github: 'terriblywise/flux',
+    npm: '@terriblywise/flux',
   },
 })
