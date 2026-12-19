@@ -19,9 +19,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
+    github: 'https://github.com/onoxm/vite-plugin-auto-router',
     npm: 'https://www.npmjs.com/package/@onoxm/auto-router-preset-react',
+    website: 'https://onoxm.github.io/vite-plugin-auto-router/guide/typed-navigation',
   },
   source: {
+    github: 'onoxm/vite-plugin-auto-router',
     npm: '@onoxm/auto-router-preset-react',
   },
 })

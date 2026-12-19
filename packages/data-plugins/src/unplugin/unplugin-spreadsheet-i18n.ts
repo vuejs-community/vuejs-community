@@ -19,7 +19,7 @@ export default defineProjectMeta({
     'csv',
     'dsv',
     'i18n',
-    'internalization',
+    'internationalization',
     'localization',
     'localize',
     'unplugin',
