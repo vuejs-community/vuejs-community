@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-module-list',
-  description: 'Vite plugin that writes a module that dynamically imports modules found in a folder.',
+  description: '🧶 Vite plugin that generates imports for a folder\'s modules.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -16,12 +16,12 @@ export default defineProjectMeta({
     'import',
   ],
   links: {
-    github: 'https://github.com/davidbonnet/vite-plugin-module-list',
+    github: 'https://github.com/nevoland/vite-plugin-module-list',
     npm: 'https://www.npmjs.com/package/vite-plugin-module-list',
-    website: 'https://github.com/davidbonnet/vite-plugin-module-list#readme',
+    website: 'https://github.com/nevoland/vite-plugin-module-list#readme',
   },
   source: {
-    github: 'davidbonnet/vite-plugin-module-list',
+    github: 'nevoland/vite-plugin-module-list',
     npm: 'vite-plugin-module-list',
   },
   stats: {

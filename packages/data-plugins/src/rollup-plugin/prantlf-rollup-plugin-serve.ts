@@ -9,10 +9,10 @@ export default defineProjectMeta({
     'rollup-plugin',
   ],
   tags: [
+    'dev-server',
     'rollup',
     'rollup-plugin',
     'serve',
-    'dev-server',
     'static',
   ],
   links: {

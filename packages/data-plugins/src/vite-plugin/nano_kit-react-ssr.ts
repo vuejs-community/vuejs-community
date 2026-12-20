@@ -21,7 +21,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/TrigenSoftware/nano_kit',
     npm: 'https://www.npmjs.com/package/@nano_kit/react-ssr',
-    website: 'https://nano-kit.js.org/integrations/react-ssr',
+    website: 'https://nano-kit.js.org/ssr-integrations/react',
   },
   source: {
     github: 'TrigenSoftware/nano_kit',

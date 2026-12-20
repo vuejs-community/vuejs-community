@@ -21,7 +21,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/TrigenSoftware/nano_kit',
     npm: 'https://www.npmjs.com/package/@nano_kit/preact-ssr',
-    website: 'https://nano-kit.js.org/integrations/preact-ssr',
+    website: 'https://nano-kit.js.org/ssr-integrations/preact',
   },
   source: {
     github: 'TrigenSoftware/nano_kit',

@@ -21,7 +21,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/TrigenSoftware/nano_kit',
     npm: 'https://www.npmjs.com/package/@nano_kit/svelte-ssr',
-    website: 'https://nano-kit.js.org/integrations/svelte-ssr',
+    website: 'https://nano-kit.js.org/ssr-integrations/svelte',
   },
   source: {
     github: 'TrigenSoftware/nano_kit',

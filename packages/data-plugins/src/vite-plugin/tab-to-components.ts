@@ -37,6 +37,8 @@ export default defineProjectMeta({
     'custom-editor',
     'cursor',
     'trae',
+    'winc',
+    'rscode',
     'webstorm',
     'jsx-source',
     'component-inspector',
