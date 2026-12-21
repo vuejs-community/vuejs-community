@@ -15,6 +15,8 @@ export default defineProjectMeta({
     'vite',
     'vite-plugin',
     'react',
+    'nextjs',
+    'opennext',
     'tanstack-router',
     'astro',
     'cloudflare-workers',

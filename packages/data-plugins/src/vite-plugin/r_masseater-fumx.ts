@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@r_masseater/fumx',
-  description: 'Everything for .fumx songs: read a song as a typed value, analyze its keys and chords, import it from TypeScript with Vite, edit it with a language server, convert MIDI and Ableton Live Sets with a check against the original, and lint musical rules such a',
+  description: 'Everything for .fumx songs: read a song as a typed value, analyze its keys and chords, import it from TypeScript with Vite, edit it with a language server, convert MIDI and Ableton Live Sets with a check against the original, and a linter for musical rule',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -22,12 +22,12 @@ export default defineProjectMeta({
     'voicing',
   ],
   links: {
-    github: 'https://github.com/masseater/ecosystems',
+    github: 'https://github.com/masseater/fumx',
     npm: 'https://www.npmjs.com/package/@r_masseater/fumx',
-    website: 'https://github.com/masseater/ecosystems/tree/main/libs/fumx#readme',
+    website: 'https://github.com/masseater/fumx/tree/main/libs/fumx#readme',
   },
   source: {
-    github: 'masseater/ecosystems',
+    github: 'masseater/fumx',
     npm: '@r_masseater/fumx',
   },
 })

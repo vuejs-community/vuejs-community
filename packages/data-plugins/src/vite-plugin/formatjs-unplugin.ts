@@ -22,10 +22,12 @@ export default defineProjectMeta({
     'webpack-plugin',
   ],
   links: {
+    github: 'https://github.com/formatjs/formatjs',
     npm: 'https://www.npmjs.com/package/@formatjs/unplugin',
     website: 'https://github.com/formatjs/formatjs#readme',
   },
   source: {
+    github: 'formatjs/formatjs',
     npm: '@formatjs/unplugin',
   },
   stats: {

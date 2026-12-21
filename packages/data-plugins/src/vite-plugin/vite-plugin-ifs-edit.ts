@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-ifs-edit',
-  description: 'Vite plugin for IFS visual local editing: non-destructive source instrumentation, manifest indexing, binding resolution, and shared range patching.',
+  description: 'Vite build plugin for IFS visual local editing: non-destructive source instrumentation, compact manifest indexing, offline binding resolution, and client edit runtime.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

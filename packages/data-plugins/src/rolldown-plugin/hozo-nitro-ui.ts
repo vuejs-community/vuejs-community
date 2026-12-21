@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@hozo/nitro-ui',
-  description: 'Experimental: compiles Hozo components for NitroUI (nitro-ui-renderer 0.4.0). Emits no accessibility props yet.',
+  description: 'Experimental: compiles Hozo components for NitroUI (nitro-ui-renderer 0.7.0). Emits no accessibility props yet.',
   icon: 'logos:rolldown-icon',
   category: 'plugin',
   types: [

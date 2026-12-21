@@ -15,6 +15,7 @@ export default defineProjectMeta({
     'dto',
     'code-generation',
     'vite-plugin',
+    'unplugin',
   ],
   links: {
     github: 'https://github.com/Hoegsgaard/mappergen',

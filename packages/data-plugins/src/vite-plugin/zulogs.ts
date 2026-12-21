@@ -16,6 +16,7 @@ export default defineProjectMeta({
     'logger',
     'logging',
     'monitoring',
+    'nextjs',
     'observability',
     'sourcemaps',
     'vite-plugin',

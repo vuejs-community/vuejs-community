@@ -16,9 +16,12 @@ export default defineProjectMeta({
     'build',
   ],
   links: {
+    github: 'https://github.com/phillipsharring/handlr-mono',
     npm: 'https://www.npmjs.com/package/@phillipsharring/handlr-build',
+    website: 'https://github.com/phillipsharring/handlr-mono/tree/main/packages/build',
   },
   source: {
+    github: 'phillipsharring/handlr-mono',
     npm: '@phillipsharring/handlr-build',
   },
   stats: {

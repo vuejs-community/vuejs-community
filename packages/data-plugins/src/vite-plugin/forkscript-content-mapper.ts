@@ -19,7 +19,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/sbking/forkscript',
     npm: 'https://www.npmjs.com/package/@forkscript/content-mapper',
-    website: 'https://github.com/sbking/forkscript/tree/master/packages/content-mapper',
+    website: 'https://github.com/sbking/forkscript/tree/main/packages/content-mapper',
   },
   source: {
     github: 'sbking/forkscript',

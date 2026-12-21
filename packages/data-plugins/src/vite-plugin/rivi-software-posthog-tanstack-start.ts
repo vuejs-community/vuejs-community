@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@rivi-software/posthog-tanstack-start',
-  description: 'PostHog error tracking for TanStack Start apps on Cloudflare Workers: the Worker\'s capture, the Start middlewares, the browser SDK loaded after hydration, secret-path redaction and the source map upload',
+  description: 'PostHog error tracking for TanStack Start and Next.js apps on Cloudflare Workers: the Worker\'s capture, the Start middlewares and Next.js onRequestError, the browser SDK loaded after hydration, secret-path redaction and the source map upload',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -13,6 +13,7 @@ export default defineProjectMeta({
     'error-tracking',
     'tanstack-start',
     'tanstack-router',
+    'nextjs',
     'cloudflare-workers',
     'source-maps',
     'vite-plugin',
