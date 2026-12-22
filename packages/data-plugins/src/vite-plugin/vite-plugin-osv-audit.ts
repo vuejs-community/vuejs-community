@@ -1,0 +1,47 @@
+import { defineProjectMeta } from '@vuejs-community/schema'
+
+export default defineProjectMeta({
+  name: 'vite-plugin-osv-audit',
+  description: 'Vite, Rollup and Rolldown plugin: npm audit for your lockfile at build time. Checks package-lock.json, pnpm-lock.yaml and yarn.lock against OSV.dev (CVE, GHSA and malicious-package advisories), prints vulnerable packages with severity and fixed version, o',
+  icon: 'logos:vite-icon',
+  category: 'plugin',
+  types: [
+    'vite-plugin',
+  ],
+  tags: [
+    'vite-plugin',
+    'rollup-plugin',
+    'rolldown-plugin',
+    'osv',
+    'osv-scanner',
+    'npm-audit',
+    'audit',
+    'security-audit',
+    'dependency-audit',
+    'vulnerability',
+    'vulnerabilities',
+    'vulnerability-scanner',
+    'cve',
+    'ghsa',
+    'advisory',
+    'lockfile',
+    'lockfile-audit',
+    'package-lock',
+    'pnpm-lock',
+    'yarn-lock',
+    'pnpm-audit',
+    'yarn-audit',
+    'supply-chain',
+    'supply-chain-security',
+    'malicious-packages',
+    'sca',
+    'ci',
+  ],
+  links: {
+    npm: 'https://www.npmjs.com/package/vite-plugin-osv-audit',
+    website: 'https://4eok.185.8.106.224.sslip.io/tools/npm-audit-online/?utm_source=vite-osv-audit',
+  },
+  source: {
+    npm: 'vite-plugin-osv-audit',
+  },
+})

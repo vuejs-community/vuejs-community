@@ -16,6 +16,7 @@ export default defineProjectMeta({
     'vue-i18n',
     'lazy-loading',
     'vite-plugin',
+    'nuxt',
     'cli',
     'typescript',
   ],

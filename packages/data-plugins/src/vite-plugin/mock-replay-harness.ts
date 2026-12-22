@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'mock-replay-harness',
-  description: 'Mock & Replay Harness — deterministic, multi-protocol (REST, JSON-RPC 2.0, GraphQL) and real-time (WebSocket, SSE) recording and replay engine for offline frontend development and testing.',
+  description: 'Mock & Replay Harness — deterministic, TypeScript-native, multi-protocol (REST, JSON-RPC 2.0, GraphQL) and real-time (WebSocket, SSE) recording and replay engine for offline frontend development and testing.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -10,6 +10,7 @@ export default defineProjectMeta({
   ],
   tags: [
     'mock-replay-harness',
+    'typescript',
     'mock',
     'replay',
     'http',

@@ -19,9 +19,12 @@ export default defineProjectMeta({
     'devtools',
   ],
   links: {
+    github: 'https://github.com/Fengjing95/fapi',
     npm: 'https://www.npmjs.com/package/fapi-cli',
+    website: 'https://github.com/Fengjing95/fapi#readme',
   },
   source: {
+    github: 'Fengjing95/fapi',
     npm: 'fapi-cli',
   },
 })

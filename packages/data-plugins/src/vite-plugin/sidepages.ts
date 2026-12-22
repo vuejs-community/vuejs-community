@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'sidepages',
-  description: 'Add static pages to an existing Vite SPA. Lightweight SSG for React and Vue with zero application JS by default and opt-in page hydration.',
+  description: 'Add static pages to your React or Vue SPA in one Vite build. Keep your router. Zero application JS on static pages by default, with opt-in page hydration.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

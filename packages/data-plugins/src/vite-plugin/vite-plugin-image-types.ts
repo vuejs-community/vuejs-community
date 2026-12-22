@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-image-types',
-  description: 'This [vite](https://vitejs.dev/) plugin generates a type file for the image paths in the `public` directory.',
+  description: 'Vite plugin that generates TypeScript types for the image paths in your public directory',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

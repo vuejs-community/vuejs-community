@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@path-ioc/pack',
-  description: 'Mesh registry distribution bundler & obfuscator for Path-IoC',
+  description: 'Standalone IoC module package bundler & obfuscator for Path-IoC',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
