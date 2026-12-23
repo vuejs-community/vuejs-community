@@ -16,6 +16,7 @@ export default defineProjectMeta({
     'webpack',
     'rollup',
     'esbuild',
+    'bun',
   ],
   links: {
     github: 'https://github.com/unplugin/unplugin-vue',

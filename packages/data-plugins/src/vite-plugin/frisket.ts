@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'frisket',
-  description: 'A CSS trimmer that does not break your pages: drops the rules no file uses from any stylesheet, judging escaped, nested, and never-matching selectors, as a command or a Vite or PostCSS plugin.',
+  description: 'A CSS trimmer that does not break your pages: drops the rules no file uses, as a command or a Vite or PostCSS plugin.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -12,6 +12,8 @@ export default defineProjectMeta({
     'css',
     'postcss-plugin',
     'purge',
+    'purgecss',
+    'remove-unused-css',
     'tree-shaking',
     'unused-css',
     'utility-classes',

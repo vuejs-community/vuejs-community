@@ -18,12 +18,12 @@ export default defineProjectMeta({
     'game-ui',
   ],
   links: {
-    github: 'https://github.com/getcreact/creact',
+    github: 'https://github.com/getcreact/Creact',
     npm: 'https://www.npmjs.com/package/vite-plugin-creact',
     website: 'https://getcreact.com',
   },
   source: {
-    github: 'getcreact/creact',
+    github: 'getcreact/Creact',
     npm: 'vite-plugin-creact',
   },
 })

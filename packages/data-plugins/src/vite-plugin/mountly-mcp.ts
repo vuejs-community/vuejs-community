@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'mountly-mcp',
-  description: 'Build MCP Apps (SEP-1865) views from React components — new or existing. One build emits the ui:// resource, its sidecar, and the MCP server wiring.',
+  description: 'Build MCP Apps (SEP-1865) views from React components — new or existing. One build emits the ui:// resource, its App manifest, and the MCP server wiring.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

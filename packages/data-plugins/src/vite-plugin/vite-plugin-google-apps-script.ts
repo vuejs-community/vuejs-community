@@ -12,6 +12,7 @@ export default defineProjectMeta({
     'vite',
     'googleappsscript',
     'vite-plugin',
+    'rolldown',
   ],
   links: {
     github: 'https://github.com/luthpg/vite-plugin-google-apps-script',

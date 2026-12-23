@@ -9,10 +9,10 @@ export default defineProjectMeta({
     'unplugin',
   ],
   tags: [
-    'unplugin',
-    'rollup',
-    'vite',
     'esbuild',
+    'rollup',
+    'unplugin',
+    'vite',
     'webpack',
   ],
   links: {

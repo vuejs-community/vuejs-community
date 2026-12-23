@@ -1,7 +1,7 @@
 import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
-  name: '@wassimsfrom/cypress-cucumber-ct',
+  name: '@wassert/cypress-cucumber-ct',
   description: 'Cucumber BDD integration for Cypress Component Testing with Vite. Run Gherkin feature files with React, Vue, Svelte, and Stencil.',
   icon: 'logos:vite-icon',
   category: 'plugin',
@@ -30,11 +30,11 @@ export default defineProjectMeta({
   ],
   links: {
     github: 'https://github.com/ouassimbellout1/cypress-cucumber-ct',
-    npm: 'https://www.npmjs.com/package/@wassimsfrom/cypress-cucumber-ct',
+    npm: 'https://www.npmjs.com/package/@wassert/cypress-cucumber-ct',
     website: 'https://github.com/ouassimbellout1/cypress-cucumber-ct#readme',
   },
   source: {
     github: 'ouassimbellout1/cypress-cucumber-ct',
-    npm: '@wassimsfrom/cypress-cucumber-ct',
+    npm: '@wassert/cypress-cucumber-ct',
   },
 })

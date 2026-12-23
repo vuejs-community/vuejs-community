@@ -20,7 +20,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/Hitsteps/vitepress-plugin-hitsteps',
     npm: 'https://www.npmjs.com/package/vitepress-plugin-hitsteps',
-    website: 'https://github.com/Hitsteps/vitepress-plugin-hitsteps#readme',
+    website: 'https://www.hitsteps.com/plugin/?type=vitepress',
   },
   source: {
     github: 'Hitsteps/vitepress-plugin-hitsteps',
