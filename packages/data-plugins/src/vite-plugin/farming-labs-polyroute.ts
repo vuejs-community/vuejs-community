@@ -2,13 +2,14 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@farming-labs/polyroute',
-  description: 'Write web routes in Rust, Go, or Python and serve them as standard fetch handlers.',
+  description: 'Write web routes in Rust, Go, Python, or Blood and serve them as standard fetch handlers.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
     'vite-plugin',
   ],
   tags: [
+    'blood',
     'component-model',
     'fetch',
     'go',

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-uni-subpackage-placeholder',
-  description: 'Vite plugin for uni-app mini programs: auto-inject componentPlaceholder for cross-subpackage custom components. Built-in mp platform detection.',
+  description: 'Vite plugin for uni-app mini programs: auto-inject componentPlaceholder for cross-subpackage (including main→sub) custom components. Auto-reads app.json subPackages.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

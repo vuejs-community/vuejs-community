@@ -23,7 +23,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/pan-Z2l0aHVi/mono',
     npm: 'https://www.npmjs.com/package/@greypan/codeblock-sandbox',
-    website: 'https://pan-z2l0ahvi.github.io/mono/dev-kit-demo/codeblock-sandbox/getting-started',
+    website: 'https://greypan.com/mono/dev-kit-demo/codeblock-sandbox/getting-started',
   },
   source: {
     github: 'pan-Z2l0aHVi/mono',
