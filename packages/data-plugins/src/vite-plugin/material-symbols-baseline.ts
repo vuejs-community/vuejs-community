@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'material-symbols-baseline',
-  description: 'Material Symbols corrected to align with text baseline and cap height — no container discipline, no CSS compensation.',
+  description: 'Material Symbols corrected to align with mixed CJK/Latin text and cap height — no container discipline, no CSS compensation.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

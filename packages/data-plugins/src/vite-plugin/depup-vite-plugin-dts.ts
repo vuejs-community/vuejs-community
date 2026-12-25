@@ -26,12 +26,12 @@ export default defineProjectMeta({
     'volar',
   ],
   links: {
-    github: 'https://github.com/qmhc/vite-plugin-dts',
+    github: 'https://github.com/qmhc/unplugin-dts',
     npm: 'https://www.npmjs.com/package/@depup/vite-plugin-dts',
-    website: 'https://github.com/qmhc/vite-plugin-dts#readme',
+    website: 'https://github.com/qmhc/unplugin-dts#readme',
   },
   source: {
-    github: 'qmhc/vite-plugin-dts',
+    github: 'qmhc/unplugin-dts',
     npm: '@depup/vite-plugin-dts',
   },
   stats: {

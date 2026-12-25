@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@graftweb/vite-plugin',
-  description: 'Vite plugin for Graft apps: graft.json, a simulated host in development, a .graft after build',
+  description: 'Vite plugin for Graft: graft.json, a simulated host and a .graft for apps; a local runtime origin for hosts',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -14,12 +14,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/webpodjs/graft',
+    github: 'https://github.com/graftweb/graft',
     npm: 'https://www.npmjs.com/package/@graftweb/vite-plugin',
-    website: 'https://github.com/webpodjs/graft/tree/main/packages/vite-plugin#readme',
+    website: 'https://github.com/graftweb/graft/tree/main/packages/vite-plugin#readme',
   },
   source: {
-    github: 'webpodjs/graft',
+    github: 'graftweb/graft',
     npm: '@graftweb/vite-plugin',
   },
 })
