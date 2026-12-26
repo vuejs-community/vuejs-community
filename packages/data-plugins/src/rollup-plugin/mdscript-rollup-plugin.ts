@@ -18,12 +18,12 @@ export default defineProjectMeta({
     'prompt',
   ],
   links: {
-    github: 'https://github.com/dean0x/mdscript',
+    github: 'https://github.com/dean0x/markdown-script',
     npm: 'https://www.npmjs.com/package/@mdscript/rollup-plugin',
-    website: 'https://github.com/dean0x/mdscript#readme',
+    website: 'https://github.com/dean0x/markdown-script#readme',
   },
   source: {
-    github: 'dean0x/mdscript',
+    github: 'dean0x/markdown-script',
     npm: '@mdscript/rollup-plugin',
   },
   stats: {

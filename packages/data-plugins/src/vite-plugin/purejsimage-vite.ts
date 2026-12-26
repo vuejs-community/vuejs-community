@@ -22,12 +22,12 @@ export default defineProjectMeta({
     'performance-budget',
   ],
   links: {
-    github: 'https://github.com/a-r-d/PureJsImage',
+    github: 'https://github.com/PureJsImage/PureJsImage',
     npm: 'https://www.npmjs.com/package/@purejsimage/vite',
     website: 'https://purejsimage.com/integrations/vite/',
   },
   source: {
-    github: 'a-r-d/PureJsImage',
+    github: 'PureJsImage/PureJsImage',
     npm: '@purejsimage/vite',
   },
 })

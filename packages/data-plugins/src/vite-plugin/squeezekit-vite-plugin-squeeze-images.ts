@@ -1,7 +1,7 @@
 import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
-  name: '@squeezekit/vite-plugin-image',
+  name: '@squeezekit/vite-plugin-squeeze-images',
   description: 'Vite plugin that turns plain <img> tags and existing srcsets into responsive AVIF/WebP <picture> markup at build time. Works with HTML, React, Vue, Svelte and CSS.',
   icon: 'logos:vite-icon',
   category: 'plugin',
@@ -10,11 +10,14 @@ export default defineProjectMeta({
   ],
   tags: [
     'avif',
+    'capacitor',
+    'favicon',
     'image',
     'image-optimization',
     'images',
     'picture',
     'responsive-images',
+    'rolldown-plugin',
     'sharp',
     'squeezekit',
     'srcset',
@@ -24,12 +27,12 @@ export default defineProjectMeta({
     'webp',
   ],
   links: {
-    github: 'https://github.com/squeezekit/vite-plugin-image',
-    npm: 'https://www.npmjs.com/package/@squeezekit/vite-plugin-image',
-    website: 'https://github.com/squeezekit/vite-plugin-image#readme',
+    github: 'https://github.com/squeezekit/vite-plugin-squeeze-images',
+    npm: 'https://www.npmjs.com/package/@squeezekit/vite-plugin-squeeze-images',
+    website: 'https://github.com/squeezekit/vite-plugin-squeeze-images#readme',
   },
   source: {
-    github: 'squeezekit/vite-plugin-image',
-    npm: '@squeezekit/vite-plugin-image',
+    github: 'squeezekit/vite-plugin-squeeze-images',
+    npm: '@squeezekit/vite-plugin-squeeze-images',
   },
 })

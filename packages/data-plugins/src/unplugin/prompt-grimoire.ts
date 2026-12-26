@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'prompt-grimoire',
-  description: 'Typed YAML prompt templates with runtime validation',
+  description: 'Typed YAML and Markdown prompt templates with runtime validation',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [
@@ -13,6 +13,7 @@ export default defineProjectMeta({
     'prompts',
     'llm',
     'yaml',
+    'markdown',
     'handlebars',
     'zod',
     'typescript',

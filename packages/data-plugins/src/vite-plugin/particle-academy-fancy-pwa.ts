@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@particle-academy/fancy-pwa',
-  description: 'Lean, framework-agnostic, SSR-safe PWA layer for the Fancy UI suite — install prompt, online/offline, a Workbox-free service-worker toolkit, a Vite plugin, and update detection composed on fancy-app-update.',
+  description: 'Lean, framework-agnostic, SSR-safe PWA layer for the Fancy Dev Kit — install prompt, online/offline, a Workbox-free service-worker toolkit, a Vite plugin, and update detection composed on fancy-app-update.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

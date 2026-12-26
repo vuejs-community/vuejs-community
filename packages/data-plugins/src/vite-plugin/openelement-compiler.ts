@@ -15,7 +15,6 @@ export default defineProjectMeta({
     'tsx',
     'vite',
     'vite-plugin',
-    'part-program',
   ],
   links: {
     github: 'https://github.com/open-element/openelement',

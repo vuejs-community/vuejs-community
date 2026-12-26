@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@switchyard-ts/cli',
-  description: 'The switchyard command: diagrams, xstate/SCXML export and import from machine modules; plus a Vite plugin.',
+  description: 'The switchyard command: diagrams, xstate/SCXML export and import, and add, which copies the source of the Ember parts into your app; plus a Vite plugin.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -15,12 +15,12 @@ export default defineProjectMeta({
     'diagram',
   ],
   links: {
-    github: 'https://github.com/joegaudet/switchyard',
+    github: 'https://github.com/ember-workbench/switchyard',
     npm: 'https://www.npmjs.com/package/@switchyard-ts/cli',
     website: 'https://ember-workbench.dev/switchyard/',
   },
   source: {
-    github: 'joegaudet/switchyard',
+    github: 'ember-workbench/switchyard',
     npm: '@switchyard-ts/cli',
   },
 })
