@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@jasonsdevspace/design-kit',
-  description: 'Colors, type and controls for a web page or a small app, with React or without it. Design tokens, light and dark themes and CSS components, made to work by plain JavaScript functions or React hooks, for keyboard, screen reader and forced colors.',
+  description: 'Colors, type and controls for a web page or a small app, with React or without it. Design tokens, light and dark themes and CSS components for keyboard, screen reader and forced colors, with plain JavaScript functions and some React hooks for behavior.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

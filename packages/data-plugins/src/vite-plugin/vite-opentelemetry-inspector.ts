@@ -24,7 +24,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/lutejka/vite-opentelemetry-inspector',
     npm: 'https://www.npmjs.com/package/vite-opentelemetry-inspector',
-    website: 'https://github.com/lutejka/vite-opentelemetry-inspector',
+    website: 'https://lutejka.github.io/vite-opentelemetry-inspector',
   },
   source: {
     github: 'lutejka/vite-opentelemetry-inspector',

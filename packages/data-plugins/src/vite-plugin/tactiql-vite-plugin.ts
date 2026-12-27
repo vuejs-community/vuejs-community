@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/JoviDeCroock/NoGQL',
+    github: 'https://github.com/JoviDeCroock/TactiQL',
     npm: 'https://www.npmjs.com/package/@tactiql/vite-plugin',
-    website: 'https://github.com/JoviDeCroock/NoGQL#readme',
+    website: 'https://github.com/JoviDeCroock/TactiQL#readme',
   },
   source: {
-    github: 'JoviDeCroock/NoGQL',
+    github: 'JoviDeCroock/TactiQL',
     npm: '@tactiql/vite-plugin',
   },
 })

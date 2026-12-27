@@ -21,7 +21,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/luthpg/rolldown-plugin-remove-export',
     npm: 'https://www.npmjs.com/package/rolldown-plugin-remove-export',
-    website: 'https://github.com/luthpg/rolldown-plugin-remove-export#readme',
+    website: 'https://ciderlabs.link/docs/rolldown-plugin-remove-export/',
   },
   source: {
     github: 'luthpg/rolldown-plugin-remove-export',
