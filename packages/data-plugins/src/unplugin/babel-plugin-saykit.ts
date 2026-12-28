@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'babel-plugin-saykit',
-  description: 'Babel plugin for SayKit',
+  description: 'Babel plugin and Next.js loader for SayKit',
   icon: 'icon:dark-unplugin',
   category: 'plugin',
   types: [

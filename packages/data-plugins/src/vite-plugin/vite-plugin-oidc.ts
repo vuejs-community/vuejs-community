@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-oidc',
-  description: 'A Vite plugin that provides OIDC server functionality for local development',
+  description: 'Mock OpenID Connect (OIDC) server for Vite: develop sign-in without Keycloak or another identity provider',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -13,6 +13,9 @@ export default defineProjectMeta({
     'vite',
     'plugin',
     'oidc',
+    'openid-connect',
+    'keycloak',
+    'mock',
     'oauth2',
     'development',
   ],

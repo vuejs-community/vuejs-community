@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@parlajs/compiler',
-  description: 'Compiles Parla catalogs into per-locale chunks and typed accessors.',
+  description: 'Compiles the catalogs of Parla, a type-safe i18n library, into per-locale chunks and typed accessors.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

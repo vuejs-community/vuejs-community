@@ -19,10 +19,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
+    github: 'https://github.com/cyco130/vite-plugin-fastly',
     npm: 'https://www.npmjs.com/package/vite-plugin-fastly',
     website: 'https://github.com/cyco130/vite-plugin-fastly#readme',
   },
   source: {
+    github: 'cyco130/vite-plugin-fastly',
     npm: 'vite-plugin-fastly',
   },
   stats: {

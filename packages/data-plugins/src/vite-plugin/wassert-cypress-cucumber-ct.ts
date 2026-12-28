@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@wassert/cypress-cucumber-ct',
-  description: 'Cucumber BDD integration for Cypress Component Testing with Vite. Run Gherkin feature files with React, Vue, Svelte, and Stencil.',
+  description: 'Cucumber BDD integration for Cypress Component Testing with Vite. Universal mounting for HTML, React, Vue, Svelte, Stencil, and Angular (Webpack).',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -27,6 +27,7 @@ export default defineProjectMeta({
     'svelte',
     'stencil',
     'test-automation',
+    'angular',
   ],
   links: {
     github: 'https://github.com/ouassimbellout1/cypress-cucumber-ct',

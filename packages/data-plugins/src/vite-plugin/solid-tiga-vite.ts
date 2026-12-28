@@ -18,7 +18,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/refracts-systems/tiga',
     npm: 'https://www.npmjs.com/package/@solid-tiga/vite',
-    website: 'https://github.com/refracts-systems/tiga/tree/main/packages/vite#readme',
+    website: 'https://solid-tiga.xyz',
   },
   source: {
     github: 'refracts-systems/tiga',
