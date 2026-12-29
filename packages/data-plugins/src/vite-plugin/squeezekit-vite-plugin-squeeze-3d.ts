@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@squeezekit/vite-plugin-squeeze-3d',
-  description: 'Vite plugin that makes glTF models smaller at build time, for three.js, Babylon.js, PlayCanvas and PixiJS 3D.',
+  description: 'Vite plugin that makes glTF models, VRM avatars, environment maps and Gaussian splats smaller at build time, for three.js, Spark, Babylon.js, PlayCanvas and PixiJS 3D.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -11,18 +11,24 @@ export default defineProjectMeta({
   tags: [
     '3d',
     'babylonjs',
+    'exr',
+    'gaussian-splatting',
     'glb',
     'gltf',
+    'hdr',
     'ktx2',
     'meshopt',
     'model-viewer',
     'pixijs',
     'playcanvas',
+    'ply',
+    'spz',
     'squeezekit',
     'three',
     'threejs',
     'vite',
     'vite-plugin',
+    'vrm',
     'webgl',
     'webgpu',
   ],

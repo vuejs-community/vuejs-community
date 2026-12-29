@@ -14,11 +14,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/golusoris/sveltesentio',
+    github: 'https://github.com/plurano/sveltesentio',
     npm: 'https://www.npmjs.com/package/@sveltesentio/core',
+    website: 'https://plurano.github.io/sveltesentio/',
   },
   source: {
-    github: 'golusoris/sveltesentio',
+    github: 'plurano/sveltesentio',
     npm: '@sveltesentio/core',
   },
   stats: {

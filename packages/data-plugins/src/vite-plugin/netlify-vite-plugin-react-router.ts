@@ -14,12 +14,12 @@ export default defineProjectMeta({
     'netlify',
   ],
   links: {
-    github: 'https://github.com/netlify/remix-compute',
+    github: 'https://github.com/netlify/framework-adapters',
     npm: 'https://www.npmjs.com/package/@netlify/vite-plugin-react-router',
-    website: 'https://github.com/netlify/remix-compute#readme',
+    website: 'https://github.com/netlify/framework-adapters/tree/main/packages/vite-plugin-react-router#readme',
   },
   source: {
-    github: 'netlify/remix-compute',
+    github: 'netlify/framework-adapters',
     npm: '@netlify/vite-plugin-react-router',
   },
   stats: {

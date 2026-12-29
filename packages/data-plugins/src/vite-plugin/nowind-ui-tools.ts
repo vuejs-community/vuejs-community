@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@nowind-ui/tools',
-  description: 'Nowind\'s tools: the purge (nowind-purge), the lint for HTML, JSX and TSX (nowind-lint), one command for both with a lookup of any class, recipe or token (nowind), and the Vite and PostCSS plugins that purge Nowind\'s stylesheet in a build. Agents: start at',
+  description: 'Look up classes and tokens or lint HTML, JSX and TSX with the CLI. Remove unused Nowind CSS with the CLI, Vite or PostCSS. Agents can start with llms.txt.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -19,7 +19,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/kimgranlund/nowind',
     npm: 'https://www.npmjs.com/package/@nowind-ui/tools',
-    website: 'https://kimgranlund.github.io/nowind/',
+    website: 'https://nowind.nonoun.io/',
   },
   source: {
     github: 'kimgranlund/nowind',

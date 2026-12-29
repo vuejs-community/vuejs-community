@@ -11,6 +11,7 @@ export default defineProjectMeta({
   tags: [
     'aac',
     'audio',
+    'audio-sprite',
     'compression',
     'ffmpeg',
     'mp3',

@@ -14,11 +14,13 @@ export default defineProjectMeta({
     'declarative-shadow-dom',
     'vite-plugin',
     'ssg',
+    'bff',
+    'backend-for-frontend',
   ],
   links: {
     github: 'https://github.com/fudiePlatform/fudic',
     npm: 'https://www.npmjs.com/package/@fudic/vite',
-    website: 'https://github.com/fudiePlatform/fudic/tree/main/packages/vite#readme',
+    website: 'https://fudic.dev',
   },
   source: {
     github: 'fudiePlatform/fudic',

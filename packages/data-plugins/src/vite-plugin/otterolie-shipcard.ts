@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@otterolie/shipcard',
-  description: 'Catch broken link previews and crawler blocks before deploy. Audits OG/X tags, images, robots.txt, sitemaps, and llms.txt.',
+  description: 'Checks how links to your site will look when shared, and whether search engines and AI assistants can read it.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

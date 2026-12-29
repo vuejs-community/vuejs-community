@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@squeezekit/vite-plugin-squeeze-images',
-  description: 'Vite plugin that turns plain <img> tags and existing srcsets into responsive AVIF/WebP <picture> markup at build time. Works with HTML, React, Vue, Svelte and CSS.',
+  description: 'Vite plugin that turns plain <img> tags and existing srcsets into responsive AVIF/WebP <picture> markup at build time. Works with HTML, React, Vue, Svelte, Markdown and CSS.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

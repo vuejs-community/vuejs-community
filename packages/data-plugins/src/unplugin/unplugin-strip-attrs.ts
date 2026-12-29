@@ -9,6 +9,7 @@ export default defineProjectMeta({
     'unplugin',
   ],
   tags: [
+    'bun-plugin',
     'data-cy',
     'data-testid',
     'esbuild-plugin',

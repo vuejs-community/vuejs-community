@@ -13,6 +13,7 @@ export default defineProjectMeta({
     'compression',
     'ffmpeg',
     'h264',
+    'hls',
     'mp4',
     'poster',
     'squeezekit',
