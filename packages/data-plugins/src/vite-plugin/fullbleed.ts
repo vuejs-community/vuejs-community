@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'fullbleed',
-  description: 'Generate PDFs from CSV, tables, Angular, React, Tailwind CSS, HTML and Markdown in Node.js, Vite and browsers. Bundled fonts, print CSS, JSX, PNG previews, Cloudflare Workers and a CLI.',
+  description: 'Generate PDFs from HTML, CSS, React, Angular, tables, CSV or Markdown with TeX math. Download a PDF from an element in Vite or webpack. Node.js, browser and Cloudflare Workers APIs, bundled fonts and a CLI.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -14,6 +14,8 @@ export default defineProjectMeta({
     'markdown-to-pdf',
     'markdown',
     'md-to-pdf',
+    'tex',
+    'mathjax',
     'pdf-cli',
     'pdf-generation',
     'fullbleed',

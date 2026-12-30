@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'bloddie',
-  description: 'A Lottie player that stays off the main thread, and plugins that turn animations into CSS or small compiled files: for Vite, Rspack, webpack, Rsbuild, esbuild, Bun and Astro',
+  description: 'Optimizes Lottie and Rive animations in your build: into plain CSS, or small compiled files with a player that stays off the main thread. For Vite, Rspack, webpack, Rsbuild, esbuild, Bun and Astro',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -11,6 +11,12 @@ export default defineProjectMeta({
   tags: [
     'lottie',
     'dotlottie',
+    'lottie-player',
+    'lottie-animation',
+    'rive',
+    'riv',
+    'rive-player',
+    'rive-animation',
     'animation',
     'player',
     'webassembly',

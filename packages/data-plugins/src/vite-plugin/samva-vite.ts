@@ -13,7 +13,6 @@ export default defineProjectMeta({
     'samva',
     'sml',
     'sms',
-    'tsx',
     'vite',
     'vite-plugin',
     'whatsapp',

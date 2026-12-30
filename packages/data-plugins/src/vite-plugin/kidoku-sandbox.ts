@@ -26,7 +26,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/pyyupsk/kidoku',
     npm: 'https://www.npmjs.com/package/@kidoku/sandbox',
-    website: 'https://github.com/pyyupsk/kidoku/tree/main/packages/sandbox#readme',
+    website: 'https://kidoku.fasu.dev/docs/sandbox/',
   },
   source: {
     github: 'pyyupsk/kidoku',

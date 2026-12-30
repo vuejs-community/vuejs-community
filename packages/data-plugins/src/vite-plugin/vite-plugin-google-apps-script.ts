@@ -17,7 +17,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/luthpg/vite-plugin-google-apps-script',
     npm: 'https://www.npmjs.com/package/vite-plugin-google-apps-script',
-    website: 'https://github.com/luthpg/vite-plugin-google-apps-script#readme',
+    website: 'https://ciderlabs.link/docs/vite-plugin-google-apps-script/',
   },
   source: {
     github: 'luthpg/vite-plugin-google-apps-script',

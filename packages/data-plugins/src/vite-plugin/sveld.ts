@@ -18,6 +18,9 @@ export default defineProjectMeta({
     'JSDocs',
     'vite',
     'vite-plugin',
+    'rollup-plugin',
+    'svelte5',
+    'runes',
   ],
   links: {
     github: 'https://github.com/carbon-design-system/sveld',

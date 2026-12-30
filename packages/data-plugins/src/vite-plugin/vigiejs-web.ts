@@ -24,7 +24,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/ChronicStone/vigie',
     npm: 'https://www.npmjs.com/package/@vigiejs/web',
-    website: 'https://vigie.chronicstone.dev/docs/install/frontend',
+    website: 'https://vigie.chronicstone.dev/docs/start/frontend',
   },
   source: {
     github: 'ChronicStone/vigie',

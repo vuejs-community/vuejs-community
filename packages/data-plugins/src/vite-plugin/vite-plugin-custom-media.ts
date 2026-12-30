@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'vite-plugin-custom-media',
-  description: '',
+  description: '<p align="center">  <span>English</span> &nbsp;|&nbsp;<a href="./README-JA.md">日本語</a> </p>',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
