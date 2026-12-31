@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@codexo/exojs-build',
-  description: 'Build-time Vite/Rollup plugins that load ExoJS shader files and inline typed AudioWorklet and Web Worker TypeScript modules as source strings.',
+  description: 'Build-time tooling for ExoJS: ExoPack asset discovery, cooking, packaging and inspection; typed asset definitions and imports; and Vite/Rollup shader, AudioWorklet and Web Worker plugins.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

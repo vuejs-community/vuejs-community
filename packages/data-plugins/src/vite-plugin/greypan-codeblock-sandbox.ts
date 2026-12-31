@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@greypan/codeblock-sandbox',
-  description: 'Framework-agnostic same-origin iframe codeblock sandbox: core protocol, host SDK, client runtime, and Vite plugin',
+  description: 'Framework-agnostic same-origin iframe codeblock sandbox with core protocol, host SDK, client runtime, and Vite plugin for live docs.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -10,6 +10,7 @@ export default defineProjectMeta({
   ],
   tags: [
     'sandbox',
+    'code-sandbox',
     'iframe',
     'codeblock',
     'vite',

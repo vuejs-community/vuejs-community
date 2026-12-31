@@ -17,12 +17,12 @@ export default defineProjectMeta({
     'nova',
   ],
   links: {
-    github: 'https://github.com/BharanitharanKR/NovaJS',
+    github: 'https://github.com/novajs-org/NovaJS',
     npm: 'https://www.npmjs.com/package/@nova_js/vite-plugin',
-    website: 'https://github.com/BharanitharanKR/NovaJS/tree/main/packages/vite-plugin#readme',
+    website: 'https://github.com/novajs-org/NovaJS/tree/main/packages/vite-plugin#readme',
   },
   source: {
-    github: 'BharanitharanKR/NovaJS',
+    github: 'novajs-org/NovaJS',
     npm: '@nova_js/vite-plugin',
   },
 })

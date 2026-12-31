@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'playwright-worktree',
-  description: 'Run Playwright tests in parallel Git worktrees. Isolate ports and catch stale Vite builds, wrong servers and mixed JavaScript in CI. Zero runtime dependencies.',
+  description: 'Run Playwright in parallel Git worktrees. Verify Vite previews, local files and generated inputs across test retries. Zero runtime dependencies.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -31,6 +31,13 @@ export default defineProjectMeta({
     'typescript',
     'cli',
     'zero-dependencies',
+    'build-verification',
+    'test-retries',
+    'codex',
+    'claude-code',
+    'build-manifest',
+    'worktree-isolation',
+    'preview-verification',
   ],
   links: {
     github: 'https://github.com/D2ubleAA/playwright-worktree',

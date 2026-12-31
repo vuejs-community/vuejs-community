@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@greypan/deps-reload',
-  description: 'A Plugin that watches dist folder for changes and reloads the page',
+  description: 'Vite and Webpack dev-server plugin that watches local workspace or linked npm dependency builds and triggers automatic reload.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -16,14 +16,16 @@ export default defineProjectMeta({
     'webpack-plugin',
     'monorepo',
     'hmr',
+    'hot-reload',
     'live-reload',
     'dev-server',
-    'watch',
+    'dev-tools',
+    'local-dependencies',
   ],
   links: {
     github: 'https://github.com/pan-Z2l0aHVi/mono',
     npm: 'https://www.npmjs.com/package/@greypan/deps-reload',
-    website: 'https://pan-z2l0ahvi.github.io/mono/dev-kit-demo/deps-reload/getting-started',
+    website: 'https://greypan.com/mono/dev-kit-demo/deps-reload/getting-started',
   },
   source: {
     github: 'pan-Z2l0aHVi/mono',

@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'rooklang',
-  description: 'A language with JavaScript semantics, Go-style syntax, goroutines on real threads and static types that compiles to readable JavaScript',
+  description: 'A language with JavaScript semantics, its own syntax, goroutines on real threads and static types that compiles to readable JavaScript',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -14,7 +14,6 @@ export default defineProjectMeta({
     'compiler',
     'javascript',
     'static-typing',
-    'go',
     'goroutines',
     'channels',
     'concurrency',

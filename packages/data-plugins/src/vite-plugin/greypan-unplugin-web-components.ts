@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@greypan/unplugin-web-components',
-  description: 'Unplugin for web components auto-import',
+  description: 'Vite and Webpack plugin for automatic on-demand importing of Lit and custom Web Components in React, Vue, and Vite HTML entries.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -18,14 +18,14 @@ export default defineProjectMeta({
     'webpack',
     'webpack-plugin',
     'react',
-    'vue',
+    'vue3',
     'lit',
     'tree-shaking',
   ],
   links: {
     github: 'https://github.com/pan-Z2l0aHVi/mono',
     npm: 'https://www.npmjs.com/package/@greypan/unplugin-web-components',
-    website: 'https://pan-z2l0ahvi.github.io/mono/dev-kit-demo/unplugin-web-components/getting-started',
+    website: 'https://greypan.com/mono/dev-kit-demo/unplugin-web-components/getting-started',
   },
   source: {
     github: 'pan-Z2l0aHVi/mono',

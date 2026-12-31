@@ -14,14 +14,16 @@ export default defineProjectMeta({
     'vue',
     'vite-plugin',
     'style-guide',
+    'styleguide',
     'design-system',
+    'design-tokens',
     'component-library',
     'dark-mode',
   ],
   links: {
     github: 'https://github.com/jasonworden/lookbooklet',
     npm: 'https://www.npmjs.com/package/vitepress-lookbooklet',
-    website: 'https://github.com/jasonworden/lookbooklet/tree/main/packages/vitepress#readme',
+    website: 'https://lookbooklet.jasonworden.com/docs/vitepress/',
   },
   source: {
     github: 'jasonworden/lookbooklet',

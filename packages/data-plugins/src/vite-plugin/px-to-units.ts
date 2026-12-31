@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'px-to-units',
-  description: '将 CSS 中的 px 转为 vw、vh、rem 等单位，支持忽略规则、转换预览、批量转换、文件监听及 PostCSS 和 Vite 插件',
+  description: '按 CSS 属性和选择器将 px 混合转成 vw、vh、rem 等单位。CLI、Node.js、PostCSS 和 Vite 共用项目配置',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

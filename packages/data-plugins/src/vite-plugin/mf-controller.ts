@@ -16,9 +16,12 @@ export default defineProjectMeta({
     'devtools',
   ],
   links: {
+    github: 'https://github.com/lencys/mf-controller',
     npm: 'https://www.npmjs.com/package/mf-controller',
+    website: 'https://github.com/lencys/mf-controller#readme',
   },
   source: {
+    github: 'lencys/mf-controller',
     npm: 'mf-controller',
   },
 })

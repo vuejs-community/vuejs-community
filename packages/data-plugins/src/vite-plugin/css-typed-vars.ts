@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'css-typed-vars',
-  description: 'Type-safe CSS custom properties: generate typed TypeScript constants from CSS, SCSS and Less variables. CLI and Vite, webpack, Rollup, esbuild plugin.',
+  description: 'Type-safe CSS custom properties: generate typed TypeScript constants from CSS, SCSS and Less variables. CLI and Vite, webpack, Rspack, Rollup, esbuild plugin.',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -26,6 +26,9 @@ export default defineProjectMeta({
     'vite-plugin',
     'webpack',
     'webpack-plugin',
+    'rspack',
+    'rspack-plugin',
+    'rsbuild',
     'rollup',
     'rollup-plugin',
     'esbuild',
