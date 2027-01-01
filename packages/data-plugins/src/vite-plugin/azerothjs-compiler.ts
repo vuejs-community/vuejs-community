@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@azerothjs/compiler',
-  description: 'AzerothJS compiler - .azeroth single-file-component compiler (markup to h() calls) and Vite plugin',
+  description: 'AzerothJS compiler - .azeroth single-file-component compiler (markup to h() calls), Vite plugin and azeroth-tsc project type checker',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [

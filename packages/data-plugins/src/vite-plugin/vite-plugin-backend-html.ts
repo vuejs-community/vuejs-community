@@ -16,12 +16,12 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   links: {
-    github: 'https://github.com/doberkofler/vite-plugin-merge-css',
+    github: 'https://github.com/doberkofler/vite-plugin-backend-html',
     npm: 'https://www.npmjs.com/package/vite-plugin-backend-html',
-    website: 'https://github.com/doberkofler/vite-plugin-merge-css#readme',
+    website: 'https://github.com/doberkofler/vite-plugin-backend-html#readme',
   },
   source: {
-    github: 'doberkofler/vite-plugin-merge-css',
+    github: 'doberkofler/vite-plugin-backend-html',
     npm: 'vite-plugin-backend-html',
   },
   stats: {

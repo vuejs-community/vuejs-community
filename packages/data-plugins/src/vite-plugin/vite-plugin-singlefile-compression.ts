@@ -63,7 +63,7 @@ export default defineProjectMeta({
     'vite-plugin-singlefile',
     'vite-plugin-compression',
     'vite-plugin-compression2',
-    'html-minifier-terser',
+    'parse5',
   ],
   links: {
     github: 'https://github.com/bddjr/vite-plugin-singlefile-compression',

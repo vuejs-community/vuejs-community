@@ -9,12 +9,15 @@ export default defineProjectMeta({
     'vite-plugin',
   ],
   tags: [
+    'avif',
     'image',
+    'image-optimization',
     'react',
     'responsive-images',
     'srcset',
     'vite',
     'vite-plugin',
+    'webp',
   ],
   links: {
     github: 'https://github.com/fueled-by-donuts/micro-image',

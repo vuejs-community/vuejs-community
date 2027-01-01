@@ -19,7 +19,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/BrishStack/js',
     npm: 'https://www.npmjs.com/package/@brishstack/compiler',
-    website: 'https://github.com/BrishStack/js/tree/main/packages/compiler#readme',
+    website: 'https://js.brishstack.com',
   },
   source: {
     github: 'BrishStack/js',
