@@ -22,7 +22,7 @@ export default defineProjectMeta({
   links: {
     github: 'https://github.com/elringus/imgit',
     npm: 'https://www.npmjs.com/package/imgit',
-    website: 'https://imgit.dev',
+    website: 'https://imgit.elringus.com',
   },
   source: {
     github: 'elringus/imgit',

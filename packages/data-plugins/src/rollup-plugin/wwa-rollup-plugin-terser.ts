@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: '@wwa/rollup-plugin-terser',
-  description: '[![Build and Test](https://github.com/sjinks/rollup-plugin-terser/actions/workflows/ci.yml/badge.svg)](https://github.com/sjinks/rollup-plugin-terser/actions/workflows/ci.yml) [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?projec',
+  description: '[![Build and Test](https://github.com/sjinks/rollup-plugin-terser/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sjinks/rollup-plugin-terser/actions/workflows/ci.yml?query=branch%3Amaster) [![Quality Gate Status](https://sonarcloud.',
   icon: 'logos:rollupjs',
   category: 'plugin',
   types: [

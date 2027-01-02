@@ -18,12 +18,12 @@ export default defineProjectMeta({
     'worklet',
   ],
   links: {
-    github: 'https://github.com/yuichkun/unworklet',
+    github: 'https://github.com/escentier/unworklet',
     npm: 'https://www.npmjs.com/package/@unworklet/unplugin',
-    website: 'https://github.com/yuichkun/unworklet#readme',
+    website: 'https://github.com/escentier/unworklet#readme',
   },
   source: {
-    github: 'yuichkun/unworklet',
+    github: 'escentier/unworklet',
     npm: '@unworklet/unplugin',
   },
   stats: {

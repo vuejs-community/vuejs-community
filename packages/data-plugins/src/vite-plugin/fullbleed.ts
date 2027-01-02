@@ -2,7 +2,7 @@ import { defineProjectMeta } from '@vuejs-community/schema'
 
 export default defineProjectMeta({
   name: 'fullbleed',
-  description: 'Generate PDFs from HTML, CSS, React, Angular, Quill Delta, Tiptap JSON, tables, CSV or Markdown with TeX math. Export canvas charts with searchable report text in Vite or webpack. Node.js, browser and Cloudflare Workers APIs, bundled fonts and a CLI.',
+  description: 'Generate PDFs from HTML, CSS, forms, React, Angular, Quill Delta, Tiptap JSON, tables, CSV or Markdown with TeX math. Export canvas charts with searchable report text in Vite or webpack. Node.js, browser and Cloudflare Workers APIs, bundled fonts and a CL',
   icon: 'logos:vite-icon',
   category: 'plugin',
   types: [
@@ -48,6 +48,7 @@ export default defineProjectMeta({
     'quill',
     'quill-delta',
     'quill-to-pdf',
+    'html-form-to-pdf',
   ],
   links: {
     github: 'https://github.com/fullbleed-engine/fullbleed-node',

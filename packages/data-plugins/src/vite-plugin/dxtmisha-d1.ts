@@ -38,6 +38,11 @@ export default defineProjectMeta({
     'snackbar',
     'pagination',
     'aria',
+    'chat',
+    'comment',
+    'notification',
+    'footer',
+    'social-links',
   ],
   links: {
     github: 'https://github.com/dxtmisha/dxt-ui',
